@@ -1,8 +1,0 @@
-PASS 1 — catalogue et compteur 500
-PASS 2 — 30 nouveaux parcours de dialogue
-PASS 3 — consentement local exact et rendu SVG
-PASS 4 — refus sans changement
-PASS 5 — rôles de niveaux différents, rappel et double validation sans doublon
-PASS 6 — deux jeux, quatre rôles, erreurs sans pénalité
-PASS 7 — huit missions, aucun XP ni pénalité
-PASS 8 — mobile, zéro erreur JS et zéro requête réseau

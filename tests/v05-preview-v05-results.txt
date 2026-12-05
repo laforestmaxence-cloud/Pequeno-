@@ -1,8 +1,0 @@
-PASS 1 — catalogue, compteurs, 80 mots par lieu
-PASS 2 — maison et personnages SVG, 8 interactions, verrouillage
-PASS 3 — huit interactions complètes, erreurs sans pénalité, mission réussie
-PASS 4 — répétition sans double récompense
-PASS 5 — quatre décorations répercutées visuellement
-PASS 6 — isolation des maisons, exercices et retours de profil
-PASS 7 — croissance du personnage au seuil de 350 mots
-PASS 8 — 320/390/740 px, zéro erreur JavaScript, zéro requête réseau

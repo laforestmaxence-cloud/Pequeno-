@@ -1,8 +1,0 @@
-PASS 1 — placement complet, sans XP
-PASS 2 — deux difficultés distinctes
-PASS 3 — mémory, erreur puis toutes les paires
-PASS 4 — reconstruction et retrait de mots
-PASS 5 — six fiches de grammaire
-PASS 6 — confirmation des deux profils
-PASS 7 — avatar indépendant
-PASS 8 — aucun débordement, erreur JS ni requête réseau

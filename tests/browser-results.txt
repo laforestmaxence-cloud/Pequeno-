@@ -1,1 +1,0 @@
-Test HTTP bloqué avant chargement : net::ERR_BLOCKED_BY_ADMINISTRATOR (127.0.0.1:8765). Aucun test de cette suite déclaré réussi.
