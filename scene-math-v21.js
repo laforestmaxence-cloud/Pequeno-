@@ -34,5 +34,9 @@ const SceneMath21=(()=>{
  const focal=aspect=>(1/Math.tan(.55))*Math.min(1,aspect/.92);
  const clampZoom=z=>Math.max(7,Math.min(16,z));
  const pinchZoom=(initialZoom,initialDistance,distance)=>clampZoom(initialZoom*initialDistance/Math.max(10,distance));
- return {hit,pick,meshHit,pickMesh,pickMeshHit,screenRay,move,focal,clampZoom,pinchZoom,hinge,rotateX};})();
+ const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
+ // Pan in camera-relative horizontal/depth axes; keep target inside room bounds.
+ function panTarget(target,dx,dy,angle,zoom,height){const speed=zoom/Math.max(1,height);return [clamp(target[0]-speed*(Math.cos(angle)*dx-Math.sin(angle)*dy),-2.85,2.85),target[1],clamp(target[2]+speed*(Math.sin(angle)*dx+Math.cos(angle)*dy),-2.4,2.4)];}
+ const cameraRise=r=>clamp(r,.08,1.05);
+ return {panTarget,cameraRise,hit,pick,meshHit,pickMesh,pickMeshHit,screenRay,move,focal,clampZoom,pinchZoom,hinge,rotateX};})();
 if(typeof module!=='undefined')module.exports=SceneMath21;
