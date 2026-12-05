@@ -1,0 +1,4 @@
+PASS parent dialogue and contextual lesson
+PASS quest feedback, lock and preserved canvas
+PASS mobile 320px and no JS error
+PASS contextual door only opens after mastery

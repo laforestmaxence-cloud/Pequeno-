@@ -1,0 +1,12 @@
+Native EGL/GLES renderer: llvmpipe (LLVM 19.1.7, 256 bits)
+Version: OpenGL ES 3.2 Mesa 25.0.7-2
+PASS exact scene GLSL shaders compiled and linked in native GLES2
+PASS native draw: 262 objects, 4962 distinct colors, 820x560 pixels
+Native EGL/GLES renderer: llvmpipe (LLVM 19.1.7, 256 bits)
+Version: OpenGL ES 3.2 Mesa 25.0.7-2
+PASS exact scene GLSL shaders compiled and linked in native GLES2
+PASS native draw: 262 objects, 3836 distinct colors, 390x410 pixels
+Native EGL/GLES renderer: llvmpipe (LLVM 19.1.7, 256 bits)
+Version: OpenGL ES 3.2 Mesa 25.0.7-2
+PASS exact scene GLSL shaders compiled and linked in native GLES2
+PASS native draw: 262 objects, 4994 distinct colors, 820x560 pixels

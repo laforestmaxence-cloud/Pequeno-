@@ -1,0 +1,7 @@
+PASS 1 — catalogue 600
+PASS 2 — 30 branches de conversation
+PASS 3 — 10 branches histoires et erreurs
+PASS 4 — 12 activités de compréhension et grammaire
+PASS 5 — immersion et traduction à la demande
+PASS 6 — journal séparé, échappement et suppression
+PASS 7 — mobile, validation, zéro erreur JS et zéro requête

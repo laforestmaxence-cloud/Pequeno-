@@ -1,0 +1,7 @@
+PASS 1 — accueil mobile et cinq zones
+PASS 2 — QCM complet
+PASS 3 — isolation en mémoire
+PASS 4 — saisie espagnole
+PASS 5 — dialogue guidé
+PASS 6 — renommage échappé
+PASS 7 — aucune erreur JavaScript ni requête réseau (voix non sollicitée)
