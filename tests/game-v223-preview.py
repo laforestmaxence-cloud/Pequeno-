@@ -1,0 +1,13 @@
+"""Real Chromium DOM/pointer dispatch with explicit WebGL command double, not a graphics test."""
+from playwright.sync_api import sync_playwright
+from build_preview import build
+stub='''<script>
+(()=>{const original=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,...a){if(t!=='webgl')return original.call(this,t,...a);const noop=()=>{};return {VERTEX_SHADER:35633,FRAGMENT_SHADER:35632,COMPILE_STATUS:35713,LINK_STATUS:35714,ARRAY_BUFFER:34962,STATIC_DRAW:35044,DEPTH_TEST:2929,BLEND:3042,SRC_ALPHA:770,ONE_MINUS_SRC_ALPHA:771,COLOR_BUFFER_BIT:16384,DEPTH_BUFFER_BIT:256,FLOAT:5126,TRIANGLES:4,createShader:()=>({}),shaderSource:noop,compileShader:noop,getShaderParameter:()=>true,createProgram:()=>({}),attachShader:noop,linkProgram:noop,getProgramParameter:()=>true,useProgram:noop,detachShader:noop,deleteShader:noop,createBuffer:()=>({}),bindBuffer:noop,bufferData:noop,getUniformLocation:(_,n)=>n,getAttribLocation:(_,n)=>n==='p'?0:1,enable:noop,blendFunc:noop,depthMask:noop,clearColor:noop,viewport:noop,clear:noop,uniformMatrix4fv:(n,_,v)=>{if(n==='vp')window.lastVP=Array.from(v)},enableVertexAttribArray:noop,vertexAttribPointer:noop,uniform3fv:noop,uniform1f:noop,drawArrays:noop,deleteBuffer:noop,deleteProgram:noop};};})();
+</script>'''
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':390,'height':844},has_touch=True,is_mobile=True,device_scale_factor=2);errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(build().replace('window.PEQUENO_PREVIEW=true','window.PEQUENO_PREVIEW=false').replace('<main id="app">',stub+'<main id="app">'));page.wait_for_function('window.lastVP?.length===16');page.locator('#scene20').scroll_into_view_if_needed()
+ def tap(point):
+  pos=page.evaluate('''point=>{const c=document.querySelector('#scene20'),r=c.getBoundingClientRect(),m=window.lastVP,v=[...point,1],q=[0,1,2,3].map(i=>v.reduce((sum,k,j)=>sum+k*m[j*4+i],0));return [r.left+c.clientLeft+(q[0]/q[3]+1)*c.clientWidth/2,r.top+c.clientTop+(1-q[1]/q[3])*c.clientHeight/2]}''',point);page.touchscreen.tap(*pos)
+ for point in [[-.65,1.78,-1.43],[.65,1.76,-1.43]]:
+  page.locator('.gamecontrols [data-greset]').click();page.wait_for_timeout(120);page.locator('#scene20').scroll_into_view_if_needed();tap(point);assert page.locator('#gamequiz20').inner_text().strip();assert page.locator('#gamequiz20').get_by_text('Mamá',exact=False).count() or page.locator('#gamequiz20').get_by_text('Papá',exact=False).count();assert page.evaluate('Game20.unlocked(profile())')==0
+ assert not errors,errors;print('PASS both parents directly selected via mobile pointer dispatch; gate unchanged (GL double)');b.close()

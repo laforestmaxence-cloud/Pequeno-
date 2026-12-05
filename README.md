@@ -66,3 +66,5 @@ Glisser pour orienter la caméra horizontalement et verticalement ; pincer pour 
 ### V2.2.2
 
 Premiers modèles importés Kenney CC0 (commode, lampe, livres, plante), intégrés à la scène avec picking direct et palette adaptée. Voir `ASSETS-V222.md`. 101 tests Node + 72 scénarios Chromium = 173 contrôles. Le rendu natif indépendant ne remplace pas un test WebGL Safari. Aucune nouvelle pièce, aucune modification du format de sauvegarde.
+
+V2.2.3 : tête de Mamá adaptée du pack Kenney Mini Characters (CC0), animation procédurale et textures procédurales ajustées. Voir `ASSETS-V223.md`. Les 176 contrôles ciblés comprennent 103 Node et 73 Chromium. Safari réel reste à vérifier.
