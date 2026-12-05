@@ -62,3 +62,7 @@ Adresse prévue : https://laforestmaxence-cloud.github.io/Pequeno-/ ; le dépôt
 
 ### V2.2.1
 Glisser pour orienter la caméra horizontalement et verticalement ; pincer pour zoomer et déplacer deux doigts ensemble pour recadrer ; bouton œil pour changer la hauteur, maison pour revenir à la vue générale. La fiche de découverte se place sous le canvas pour ne pas masquer l'objet. La 3D Safari physique reste à valider. Les données de sauvegarde ne changent pas.
+
+### V2.2.2
+
+Premiers modèles importés Kenney CC0 (commode, lampe, livres, plante), intégrés à la scène avec picking direct et palette adaptée. Voir `ASSETS-V222.md`. 101 tests Node + 72 scénarios Chromium = 173 contrôles. Le rendu natif indépendant ne remplace pas un test WebGL Safari. Aucune nouvelle pièce, aucune modification du format de sauvegarde.

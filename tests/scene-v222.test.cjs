@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const ctx=vm.createContext({});vm.runInContext(fs.readFileSync(require.resolve('../scene-v20.js'),'utf8'),ctx);const models=vm.runInContext('Object.fromEntries(["cabinet","lamp","books","plant"].map(n=>[n,Furniture222.geometry(n)]))',ctx);
+test('four imported CC0 models have the expected unique triangle counts and valid normals',()=>{for(const [n,count] of Object.entries({cabinet:180,lamp:76,books:62,plant:102})){let v=Object.values(models[n]).flat();a.equal(v.length/18,count,n);for(let i=0;i<v.length;i+=6){a.ok(v.slice(i,i+3).every(x=>Number.isFinite(x)&&Math.abs(x)<=.5));a.ok(Math.abs(Math.hypot(...v.slice(i+3,i+6))-1)<1e-8)}}});
+test('the lamp is a discovery object, not a new bedroom gate',()=>{const G=require('../game-v20.js');a.ok(!G.rooms[0].includes('la lámpara'));a.equal(G.unlocked({game20:{'la lámpara':['recognize','reverse']}}),0);});
