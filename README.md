@@ -59,3 +59,6 @@ Le jeu démarre dans la chambre et affiche `V2.2` dans son en-tête. Toucher dir
 Adresse prévue : https://laforestmaxence-cloud.github.io/Pequeno-/ ; le dépôt public `laforestmaxence-cloud/Pequeno-` est indépendant de Today. Les sauvegardes ne sont jamais publiées. Pour appliquer la mise à jour, fermer les onglets et la PWA puis rouvrir ; ne pas effacer les données sans export. Les sauvegardes restent liées à cette origine et ne sont pas synchronisées.
 
 165 contrôles ciblés : 97 Node, 68 Chromium. Rendu natif inspecté séparément ; le WebGL réel de Chromium reste bloqué. Voir `ROADMAP.md` et `RENDU-3D-V22.md` pour les limites de validation, les sources et les licences. V2.2 est une version expérimentale à tester sur Safari iPhone, pas une chambre graphiquement finalisée.
+
+### V2.2.1
+Glisser pour orienter la caméra horizontalement et verticalement ; pincer pour zoomer et déplacer deux doigts ensemble pour recadrer ; bouton œil pour changer la hauteur, maison pour revenir à la vue générale. La fiche de découverte se place sous le canvas pour ne pas masquer l'objet. La 3D Safari physique reste à valider. Les données de sauvegarde ne changent pas.
