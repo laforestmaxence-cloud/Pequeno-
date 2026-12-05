@@ -51,3 +51,11 @@ Le ZIP Cloudflare contient uniquement les ressources d'exécution à sa racine ;
 
 ### V2.1.1 — Première quête et mouvements articulés
 La chambre conserve les trois objets pédagogiques et les six validations nécessaires au salon. Les parents guident le joueur du lit à la fenêtre puis à la porte. Les rotations procédurales des membres et le mouvement interpolé sont testés par capture de commandes et rendu EGL/GLES indépendant. Le contexte WebGL de Chromium reste indisponible ; vérifier sur Safari iPhone avant de conclure à la compatibilité. Aucun changement de schéma de sauvegarde.
+
+## V2.2 — Test de reconstruction sur GitHub Pages
+
+Le jeu démarre dans la chambre et affiche `V2.2` dans son en-tête. Toucher directement un objet visible le cadre de près et ouvre sa fiche en espagnol. Pincer pour zoomer, glisser pour orienter la caméra, fermer la fiche ou revenir à la vue générale (⌂). Les neuf objets optionnels donnent des découvertes libres, les trois objets principaux débloquent le salon uniquement après six validations. Aucune migration de données supplémentaire. Les anciennes activités restent conservées dans le code, accessibles en mode historique de test, pas en accès libre dans le jeu de progression.
+
+Adresse prévue : https://laforestmaxence-cloud.github.io/Pequeno-/ ; le dépôt public `laforestmaxence-cloud/Pequeno-` est indépendant de Today. Les sauvegardes ne sont jamais publiées. Pour appliquer la mise à jour, fermer les onglets et la PWA puis rouvrir ; ne pas effacer les données sans export. Les sauvegardes restent liées à cette origine et ne sont pas synchronisées.
+
+165 contrôles ciblés : 97 Node, 68 Chromium. Rendu natif inspecté séparément ; le WebGL réel de Chromium reste bloqué. Voir `ROADMAP.md` et `RENDU-3D-V22.md` pour les limites de validation, les sources et les licences. V2.2 est une version expérimentale à tester sur Safari iPhone, pas une chambre graphiquement finalisée.
