@@ -51,6 +51,8 @@ with sync_playwright() as p:
    for i in range(20):
     model=page.evaluate('([id,i,first,routes])=>Juntos353.turn({id,i,first,routes})',[scenario,i,first,routes])
     expect(page.locator('.j353bubble p').first).to_have_text(model['es'])
+    if i==12 and scenario=='work45':assert ('turno de tarde' in model['es'])==bool(routes[3])
+    if i==15 and scenario=='rent45':assert ('acta de entrega' in model['es'])==bool(routes[0])
     expect(page.locator('.j353roles [aria-current=true]')).to_have_attribute('data-avatar-mood','ready')
     expect(page.locator('.j353roles [data-avatar-mood=listen]')).to_have_count(1)
     if i==0:
