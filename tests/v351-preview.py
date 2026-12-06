@@ -35,13 +35,17 @@ with sync_playwright() as p:
   assert page.evaluate('profile().v30[0].mask===1')
   page.evaluate("for(let i=0;i<2;i++)for(const w of P30.lessons[i].items)P30.record(profile(),w.id,1,true,1);render()")
   assert page.locator('.costa-route-progress').evaluate('e=>e.value===2')
+  expect(page.locator('.costa-person')).to_have_attribute('aria-label','Personnage, étape 1')
+  assert page.locator('.costa-stop[data-costa-state=locked]').count()==7
+  page.evaluate("for(let i=2;i<4;i++)for(const w of P30.lessons[i].items)P30.record(profile(),w.id,1,true,1);render()")
+  assert page.locator('.costa-route-progress').evaluate('e=>e.value===4')
   expect(page.locator('.costa-person')).to_have_attribute('aria-label','Personnage, étape 2')
   assert page.locator('.costa-stop[data-costa-state=locked]').count()==6
   page.locator('[data-action=switch]').tap()
   assert page.locator('.costa-route-progress').evaluate('e=>e.value===0')
   expect(page.locator('.costa-person')).to_have_attribute('aria-label','Personnage, étape 1')
   page.locator('[data-action=switch]').tap()
-  assert page.locator('.costa-route-progress').evaluate('e=>e.value===2')
+  assert page.locator('.costa-route-progress').evaluate('e=>e.value===4')
   assert not errors,errors
   print('PASS illustrated route, actual unlock, real answer and profile isolation',width,height)
   page.close()
