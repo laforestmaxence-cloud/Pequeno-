@@ -1,0 +1,83 @@
+from playwright.sync_api import sync_playwright,expect
+from build_preview import build
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+ for width,height in [(414,896),(320,568)]:
+  page=b.new_page(viewport={'width':width,'height':height},has_touch=True,is_mobile=True,device_scale_factor=1,reduced_motion='reduce')
+  errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(build(False))
+  assert page.locator('.p30nav button').count()==4
+  assert page.locator('.p30step[data-p30^="lesson:"]').count()==36
+  page.evaluate('profile().v40=32;render()')
+  assert page.locator('.p30step[data-p30="lesson:33"]').is_disabled()
+  page.locator('.p30step[data-p30="lesson:32"]').tap();page.locator('[data-p30=begin]').tap()
+  qs=page.evaluate('P30.planQuestions(profile(),P30.lessons[32].items.map(w=>w.id)).map((q,i)=>{q.adaptive=P40.mixedActivity(q,i);return {w:q.w,mode:q.mode,kind:P30.activity(q)}})')
+  assert len(qs)==30 and len(set(q['w']['id'] for q in qs))==30
+  for i,q in enumerate(qs):
+   if q['kind']=='listen':
+    expect(page.locator('.v40coach')).to_have_attribute('data-avatar-mood','listen')
+    page.locator('[data-p30=reveal]').tap()
+   if q['kind']=='write':
+    page.locator('#p30written').fill(q['w']['es']);page.locator('[data-p30=writecheck]').tap()
+   elif q['kind']=='order':
+    for k in range(len(q['w']['es'].split(' '))):page.locator(f'[data-p30="tile:{k}"]').tap()
+    page.locator('[data-p30=ordercheck]').tap()
+   else:page.get_by_role('button',name=q['w']['fr'] if q['mode']==1 else q['w']['es'],exact=True).tap()
+   expect(page.get_by_role('status').last).to_have_text('¡Perfecto!')
+   page.locator('[data-p30=next]').tap()
+   if i==4:
+    expect(page.get_by_role('heading',name='Associe les expressions')).to_be_visible()
+    for k in [965,966,967]:page.locator(f'[data-p30="bonusleft:{k}"]').tap();page.locator(f'[data-p30="bonusright:{k}"]').tap()
+    page.locator('[data-p30=bonusclose]').tap()
+   if i==14:
+    expect(page.get_by_role('heading',name='Conjugue le verbe')).to_be_visible()
+    page.get_by_role('button',name='abrí',exact=True).tap()
+    page.locator('[data-p30=bonusclose]').tap()
+   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(width,i)
+  expect(page.get_by_role('heading',name='¡Muy bien!',exact=True)).to_be_visible()
+  page.locator('[data-p30=close]').tap();assert page.evaluate('P30.next(profile())===33&&Engine.validate(state)')
+  page.evaluate('Object.values(profile().v30).forEach(v=>v.due=0)')
+  planned=page.evaluate('P30.planQuestions(profile(),P30.lessons[32].items.map(w=>w.id),true).map(q=>q.w.id)')
+  assert set(planned[-5:])==set(range(985,990)),planned
+  page.locator('[data-action=switch]').tap();assert page.evaluate('profile().v30===undefined&&profile().v40===undefined')
+  page.locator('.v40tools summary').tap()
+  page.locator('[data-p30="x32:dict"]').tap()
+  report=page.evaluate('P32.lexicalReport46(ALL_WORDS,P30.items,P31.packs.flatMap(p=>p.items))')
+  assert len(report['accepted'])>200
+  target=report['accepted'][0]
+  page.locator('#p32search').fill(target['es'])
+  expect(page.locator('#p32results .p30phrase b').filter(has_text=target['es']).first).to_be_visible()
+  page.locator('[data-p30="x32:close"]').tap()
+  page.locator('[data-page=couple]').tap();before=page.evaluate('JSON.stringify(state)')
+  for scenario in ['vet46','shop46']:
+   page.locator(f'[data-j353="start:{scenario}"]').tap()
+   routes={0:1,3:1}
+   if width==320:routes={k:0 for k in routes}
+   first=page.evaluate('state.active')
+   for i in range(20):
+    model=page.evaluate('([id,i,first,routes])=>Juntos353.turn({id,i,first,routes})',[scenario,i,first,routes])
+    expect(page.locator('.j353bubble p').first).to_have_text(model['es'])
+    if i==11:assert ('gato' in model['es'] if scenario=='vet46' else 'finalmente' in model['es'])==bool(routes[0])
+    if i==15:assert ('enviaremos' in model['es'] if scenario=='vet46' else 'billete' in model['es'])==bool(routes[3])
+    if i==17 and scenario=='shop46':assert ('pantalón' in model['es'])==bool(routes[0])
+    expect(page.locator('.j353roles [aria-current=true]')).to_have_attribute('data-avatar-mood','ready')
+    expect(page.locator('.j353roles [data-avatar-mood=listen]')).to_have_count(1)
+    if i==0:
+     wrong=next(k for k,o in enumerate(model['options']) if not o['ok'])
+     page.locator(f'[data-j353="answer:{i}:{wrong}"]').tap()
+     expect(page.locator('.j353error')).to_be_visible()
+     expect(page.locator('.j353roles [aria-current=true]')).to_have_attribute('data-avatar-mood','retry')
+     assert page.locator('[data-j353^="next:"]').count()==0
+    right=next(k for k,o in enumerate(model['options']) if o['ok'] and o['branch']==routes.get(i,0))
+    page.locator(f'[data-j353="answer:{i}:{right}"]').tap()
+    expect(page.locator('.j353roles [aria-current=true]')).to_have_attribute('data-avatar-mood','success')
+    assert page.locator('.j353roles [aria-current=true] svg').evaluate('(e)=>getComputedStyle(e).animationName')=='none'
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(scenario,width,i)
+    page.locator(f'[data-j353="next:{i}"]').tap()
+   expect(page.get_by_role('heading',name='¡Enhorabuena!')).to_be_visible()
+   assert page.locator('.j353history p').count()==20
+   assert page.evaluate('JSON.stringify(state)')==before
+   page.locator('[data-j353=close]').tap()
+  assert not errors,errors
+  print('PASS V46 integrated new lesson, dictionary, 40 dialogue turns and two profiles',width,height)
+  page.close()
+ b.close()
