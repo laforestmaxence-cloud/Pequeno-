@@ -27,3 +27,42 @@ button,input,select,textarea{min-height:44px}button:focus-visible,input:focus-vi
 .p30hero{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px;border-radius:26px;background:#dce7cb;margin-bottom:16px;color:#314e3b}.p30hero h1{font-size:clamp(1.7rem,6vw,2.7rem)}.p30hero small{font-weight:750}.p30hero svg{flex-shrink:0}.p30stage{margin:12px 0}.p30step{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:#fff6e8;border:1px solid #e8d9c2;margin:8px 0}.p30step small{margin-left:auto;font-size:.73rem;color:#596b5c}.p30step:disabled{opacity:.55}.p30phrase{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid #e6dac5}.p30phrase small{grid-column:1;color:#596b5c}.p30phrase button{grid-column:2;grid-row:1/3}.p30nav button{font-size:10px;padding:5px 2px;min-width:0;flex:1}.p30nav button span{font-size:20px;display:block}.p30nav button[aria-current=page]{color:#306345;background:#dbe8cf}.p30nav{gap:1px}.p30stage h2{color:#874b37}.card svg[role=img]{width:100%;height:auto}.p30hero+section{margin-bottom:20px}
 
 .p30scene{width:100%;height:auto}.p30scene [data-spot]{cursor:pointer}.p30scene [data-spot]:focus circle{stroke:#283e31;stroke-width:5}.p30selected{padding:14px;background:#dce7cb;border-radius:16px;margin:12px 0}.p30selected b{font-size:1.35rem}.p30selected p{margin:4px 0}
+
+/* V3.5 — Costa Clara. Scoped to the active 2D experience; archives stay untouched. */
+:root.pequeno35{--ink:#172e42;--green:#146d66;--cream:#fff;--yellow:#f6cb75;--terra:#b44736;--muted:#526777;--coast:#173a51;--line:#dbe5e8;--coral:#b44736;--nav-space:86px;background:#f2f6f7}
+.pequeno35 body{background:#f2f6f7;color:var(--ink)}
+.pequeno35 #app{max-width:680px;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(var(--nav-space) + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));overflow-wrap:break-word}
+.pequeno35 #app header{gap:10px;margin-bottom:20px;align-items:center}
+.pequeno35 .brand{color:var(--coast);font-size:1.55rem;font-weight:850;line-height:1.15;letter-spacing:-.045em;min-width:0}
+.pequeno35 .brand small{font-size:.64rem;letter-spacing:.07em;margin-top:5px;font-weight:650}
+.pequeno35 .chip{flex:0 1 auto;min-width:0;max-width:46%;overflow-wrap:anywhere;border:1px solid var(--line);background:#fff;color:var(--coast);border-radius:16px;box-shadow:0 2px 6px #173a510d;padding:9px 12px}
+.pequeno35 .p30hero{position:relative;isolation:isolate;overflow:hidden;min-height:188px;gap:12px;padding:24px 20px;background:linear-gradient(145deg,#173a51 15%,#22556a 100%);color:#fff;border-radius:26px;box-shadow:0 12px 24px #173a5120}
+.pequeno35 .p30hero::before{content:'';position:absolute;z-index:-1;right:-64px;top:-64px;width:166px;height:166px;border-radius:50%;background:#f6cb75;opacity:.95}
+.pequeno35 .p30hero::after{content:'';position:absolute;z-index:-1;right:-45px;bottom:-75px;width:240px;height:160px;border-radius:50%;background:#3e8b8b;transform:rotate(-18deg)}
+.pequeno35 .p30hero>div{min-width:0;flex:1}.pequeno35 .p30hero small{display:inline-block;padding:6px 10px;border-radius:99px;background:#ffffff1a;color:#fff;font-size:.78rem;line-height:1.3}
+.pequeno35 .p30hero h1{font-size:clamp(1.9rem,7.5vw,2.7rem);line-height:1.08;letter-spacing:-.045em;margin:12px 0 8px}
+.pequeno35 .p30hero p{font-size:.92rem;line-height:1.45;margin:0;color:#e3eff4}.pequeno35 .p30hero svg{width:clamp(76px,24vw,116px);height:auto;filter:drop-shadow(0 6px 6px #173a5130)}
+.pequeno35 .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 5px 16px #173a5109}
+.pequeno35 h1{font-size:clamp(1.65rem,6.6vw,2.4rem);line-height:1.17;letter-spacing:-.035em}.pequeno35 h2{font-size:1.3rem;letter-spacing:-.025em;line-height:1.25}.pequeno35 .eyebrow{font-size:.72rem;color:var(--green);letter-spacing:.09em}
+.pequeno35 button{min-height:48px;min-width:44px;border-radius:14px;background:#e8f0f2;color:var(--ink);font-weight:700;white-space:normal;overflow-wrap:anywhere;line-height:1.3}
+.pequeno35 button.primary{background:var(--green);color:white;box-shadow:0 4px 0 #0c514c;border:1px solid transparent}
+.pequeno35 button.primary:active{transform:translateY(2px);box-shadow:0 2px 0 #0c514c}
+.pequeno35 button:focus-visible,.pequeno35 input:focus-visible,.pequeno35 textarea:focus-visible,.pequeno35 select:focus-visible{outline:3px solid #b44736;outline-offset:3px}
+.pequeno35 .card>.wide+.wide{margin-top:9px}.pequeno35 .p30stage{padding:16px;position:relative}.pequeno35 .p30stage h2{color:var(--coast);margin-bottom:14px}
+.pequeno35 .p30step{display:grid;grid-template-columns:34px minmax(0,1fr);gap:3px 12px;padding:13px 12px;border:1px solid #d5e4e6;background:#f8fbfb;margin:9px 0;text-align:left;box-shadow:none}
+.pequeno35 .p30step>span{display:grid;place-items:center;grid-row:1/3;min-height:34px;border-radius:12px;color:#146d66;background:#dceeea;font-size:1rem}
+.pequeno35 .p30step>b{min-width:0;line-height:1.25}.pequeno35 .p30step>small{grid-column:2;margin:0;font-size:.75rem;color:#526777;font-weight:550;line-height:1.35}
+.pequeno35 .p30step:not(:has(>span)){grid-template-columns:minmax(0,1fr)}.pequeno35 .p30step:not(:has(>span))>small{grid-column:1}
+.pequeno35 .p30step:disabled{opacity:1;background:#f1f4f5;border-color:#e0e7e9;color:#526777;box-shadow:none}.pequeno35 .p30step:disabled>span{background:#e5ecee;color:#526777}
+.pequeno35 .p30stage .p30step:not(:disabled){border-left:4px solid var(--green)}.pequeno35 button[data-p30^="branchopen:"]{background:#fff3e7;color:#87402e;border:1px solid #f1d7bc;font-size:.85rem;min-height:44px}
+.pequeno35 .p30phrase{border-color:var(--line);gap:5px 12px;padding:14px 0;grid-template-columns:minmax(0,1fr) auto;align-items:center}.pequeno35 .p30phrase small{color:var(--muted);line-height:1.45}.pequeno35 .p30phrase button{background:#e0efed;color:#145c58;padding:9px 12px}
+.pequeno35 .lesson-head{gap:12px;min-height:48px;font-weight:750;font-variant-numeric:tabular-nums;color:var(--coast)}.pequeno35 .lesson-head button{padding:8px 13px}.pequeno35 .track{height:12px;background:#dbe8e9}.pequeno35 .track span{background:linear-gradient(90deg,#146d66,#25958a)}
+.pequeno35 .exercise{padding:22px 18px}.pequeno35 .exercise h1{margin:14px 0 18px;overflow-wrap:anywhere}.pequeno35 .exercise .muted{font-size:.92rem;font-weight:650}.pequeno35 .choices{gap:10px;margin:18px 0}.pequeno35 .choices button{min-height:56px;padding:14px 12px;background:white;border:2px solid #d3e1e4;box-shadow:0 3px 0 #dce5e7;font-size:1rem;color:var(--ink)}
+.pequeno35 .choices button:active:not(:disabled){transform:translateY(2px);box-shadow:0 1px 0 #dce5e7}.pequeno35 .choices button.right{background:#dbf0e7;border-color:#146d66;color:#124c46;opacity:1}.pequeno35 .choices button.wrong{background:#fff0eb;border-color:#b44736;color:#8b3428;opacity:1}.pequeno35 .choices button:disabled:not(.right):not(.wrong){opacity:.68;box-shadow:none}
+.pequeno35 input[type=text],.pequeno35 textarea,.pequeno35 select{font-size:16px;max-width:100%;border:2px solid #bacdd3;border-radius:14px;color:var(--ink);background:#fff}.pequeno35 .exercise input{margin:10px 0}.pequeno35 progress{max-width:100%;accent-color:var(--green)}.pequeno35 .p30selected{background:#e1f1ee}
+.pequeno35 .p30nav{background:#fff;border-top:1px solid #dbe5e8;box-shadow:0 -4px 20px #173a5110;gap:2px;padding:7px max(5px,env(safe-area-inset-right)) calc(7px + env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left))}
+.pequeno35 .p30nav button{min-width:0;min-height:54px;max-width:108px;padding:5px 1px;font-size:clamp(9px,2.5vw,11px);font-weight:650;color:#526777;background:transparent;box-shadow:none;line-height:1.15;border-radius:14px;overflow-wrap:normal}
+.pequeno35 .p30nav button span{font-size:21px;line-height:1.1}.pequeno35 .p30nav button[aria-current=page]{background:#e0efed;color:#115e58;font-weight:850}
+@media(max-width:360px){.pequeno35 #app{padding-left:12px;padding-right:12px;--nav-space:98px}.pequeno35 .p30hero{padding:20px 14px}.pequeno35 .p30hero svg{width:70px}.pequeno35 .card{padding:14px}.pequeno35 .brand{font-size:1.35rem}.pequeno35 .p30nav button{font-size:9px;min-height:58px}.pequeno35 .p30phrase{gap:5px 6px}}
+@media(prefers-reduced-motion:no-preference){.pequeno35 button{transition:background .15s,transform .15s,box-shadow .15s}}
+@media(prefers-reduced-motion:reduce){.pequeno35 button{transition:none!important;animation:none!important}}
