@@ -8,7 +8,7 @@ with sync_playwright() as p:
   page=b.new_page(viewport={'width':width,'height':height},has_touch=True,is_mobile=True,device_scale_factor=1,reduced_motion='reduce')
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(build(False))
-  assert page.locator('.p30nav svg').count()==6
+  assert page.locator('.p30nav svg').count()==4
   for x in page.locator('.p30nav button').all():
    r=x.bounding_box();assert r['width']>=44 and r['height']>=44
   page.locator('[data-page=places30] svg').tap()

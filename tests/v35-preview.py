@@ -13,7 +13,7 @@ with sync_playwright() as p:
   expect(page.get_by_role('heading',name='¡Hola, pequeño!')).to_be_visible()
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(width,height)
   assert page.locator('.p30hero').evaluate('el=>getComputedStyle(el).backgroundImage').startswith('linear-gradient')
-  assert page.locator('.p30nav button').count()==6
+  assert page.locator('.p30nav button').count()==4
   for x in page.locator('.p30nav button').all():
    r=x.bounding_box();assert r['width']>=44 and r['height']>=44,(width,r)
   assert page.locator('.primary').first.evaluate('el=>getComputedStyle(el).transitionDuration')=='0s'

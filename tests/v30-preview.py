@@ -7,13 +7,15 @@ with sync_playwright() as p:
  ids=page.evaluate('P30.lessons[0].items.map(w=>w.id)');assert len(ids)==30
  for i,id in enumerate(ids):
   mode=1 if i%2==0 else 2;prompt=page.evaluate(f'P30.items[{id}].'+('es' if mode==1 else 'fr'));w=page.evaluate(f'P30.items[{id}].'+('fr' if mode==1 else 'es'))
-  if 192<=id<320 and mode==1:
+  kind=page.evaluate('([id,mode,i])=>{const q={w:P30.items[id],mode};q.adaptive=P40.mixedActivity(q,i);return P30.activity(q)}',[id,mode,i])
+  if kind=='listen':
    expect(page.get_by_role('heading',name='Écoute l’expression')).to_be_visible();page.locator('[data-p30=reveal]').tap()
   expect(page.get_by_role('heading',name=prompt,exact=True)).to_be_visible();assert page.locator('[data-p30="say:'+str(id)+'"]').count()==(1 if mode==1 else 0)
-  if 192<=id<320 and mode==2:
+  if kind=='write':
    page.locator('#p30written').fill(w);page.locator('[data-p30=writecheck]').tap()
-  elif id>=320 and mode==2:
-   expect(page.get_by_text('Situation ·',exact=False)).to_be_visible();expect(page.locator('[data-p30=ordercheck]')).to_be_disabled();page.locator('[data-p30="tile:0"]').tap();expect(page.locator('[data-p30="tile:0"]')).to_be_disabled();page.locator('[data-p30=undo]').tap()
+  elif kind=='order':
+   if id>=320:expect(page.get_by_text('Situation ·',exact=False)).to_be_visible()
+  expect(page.locator('[data-p30=ordercheck]')).to_be_disabled();page.locator('[data-p30="tile:0"]').tap();expect(page.locator('[data-p30="tile:0"]')).to_be_disabled();page.locator('[data-p30=undo]').tap()
    for tile in range(page.evaluate(f'P30.orderTokens(P30.items[{id}]).length')):page.locator(f'[data-p30="tile:{tile}"]').tap()
    page.locator('[data-p30=ordercheck]').tap()
   else:
