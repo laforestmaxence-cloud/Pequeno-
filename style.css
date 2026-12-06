@@ -107,3 +107,22 @@ button,input,select,textarea{min-height:44px}button:focus-visible,input:focus-vi
 @media(prefers-reduced-motion:no-preference){.pequeno35 .costa-ok{animation:costa-feedback-in .26s ease-out both}.pequeno35 .costa-error{animation:costa-feedback-in .26s ease-out both}@keyframes costa-feedback-in{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}}
 @media(prefers-reduced-motion:reduce){.pequeno35 .costa-feedback{animation:none!important}}
 @media(max-height:460px){.pequeno35 .costa-exercise-art svg{max-height:42px}}
+
+/* Juntos Costa Clara, local conversation */
+.pequeno35 .junto353{border-top:4px solid #146d66;scroll-margin-top:12px}
+.pequeno35 .junto353 progress{display:block;width:100%;height:12px;margin:10px 0 16px;accent-color:#146d66}
+.pequeno35 .j353roles{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.pequeno35 .j353roles span{flex:1 1 115px;border:1px solid #dbe5e8;border-radius:14px;padding:10px;color:#526777;font-size:.86rem;overflow-wrap:anywhere}
+.pequeno35 .j353roles span[aria-current=true]{background:#e0efed;border-color:#146d66;color:#115e58;font-weight:800}
+.pequeno35 .j353bubble{background:#173a51;color:#fff;border-radius:20px 20px 20px 5px;padding:16px;margin:12px 0;overflow-wrap:anywhere}
+.pequeno35 .j353bubble small{color:#dcebf0;display:block;margin-bottom:8px}
+.pequeno35 .j353bubble p{font-size:1.15rem;line-height:1.4;margin-bottom:5px}
+.pequeno35 .j353bubble p:last-child{margin-bottom:0}
+.pequeno35 .junto353 .choices button{text-align:left;overflow-wrap:anywhere}
+.pequeno35 .j353ok,.pequeno35 .j353error{padding:14px;border:1px solid;border-radius:14px;margin:10px 0;font-weight:650}
+.pequeno35 .j353ok{background:#e2f1e9;color:#12534a;border-color:#94c8ae}
+.pequeno35 .j353error{background:#fff0eb;color:#863b2c;border-color:#e3b2a5}
+.pequeno35 .j353history p{border-bottom:1px solid #dbe5e8;padding:10px 0;overflow-wrap:anywhere}
+.pequeno35 .j353history small{display:block;color:#526777;margin-top:3px}
+.pequeno35 .junto353 button[data-j353=close]{margin-top:12px}
+@media(prefers-reduced-motion:no-preference){.pequeno35 .j353ok,.pequeno35 .j353error{animation:costa-feedback-in .26s ease-out both}}
