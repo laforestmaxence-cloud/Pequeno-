@@ -6,7 +6,7 @@ with sync_playwright() as p:
   page=b.new_page(viewport={'width':width,'height':height},has_touch=True,is_mobile=True,device_scale_factor=1,reduced_motion='reduce')
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(build(False))
   assert page.locator('.p30nav button').count()==4
-  assert page.locator('.p30step[data-p30^="lesson:"]').count()==32
+  assert page.locator('.p30step[data-p30^="lesson:"]').count()==36
   page.evaluate('profile().v40=24;render()')
   assert page.locator('.p30step[data-p30="lesson:25"]').is_disabled()
   page.locator('.p30step[data-p30="lesson:24"]').tap();page.locator('[data-p30=begin]').tap()

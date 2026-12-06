@@ -2,9 +2,9 @@
 // Pequeño V3: independent curriculum, no change to historical word IDs or saves.
 const P30=(()=>{
 const V41=typeof Peq41!=='undefined'?Peq41:require('./v41.js');
-const V45=typeof Peq45!=='undefined'?Peq45:require('./v45.js');
+const V46=typeof Peq46!=='undefined'?Peq46:require('./v46.js');
 const recentAttempts=new WeakMap();
-function rememberAttempt(p,id,mode){const recent=recentAttempts.get(p)||[];recentAttempts.set(p,[{id,mode},...recent.filter(r=>r.id!==id)].slice(0,3));}
+function rememberAttempt(p,id,mode){const recent=recentAttempts.get(p)||[];recentAttempts.set(p,[{id,mode},...recent.filter(r=>r.id!==id)].slice(0,5));}
 const ages=['Bebé','Pequeñín','Niño','Adolescente','Joven','Adulto','Maduro','Señor / Señora'];
 const raw=[
 ['Les premiers liens','Mamá|Maman;Papá|Papa;Hola|Bonjour;Sí|Oui;No|Non'],
@@ -164,7 +164,7 @@ function planQuestions(p,ids,review=false){
   const queue=selected.map(id=>({w:items[id],mask:p.v30?.[id]?.mask||0}));
   const qs=[];let want=1;
   while(queue.length){let i=queue.findIndex(q=>q.mask===0||q.mask===3||q.mask===(want===1?2:1));if(i<0)i=0;const {w,mask}=queue.splice(i,1)[0];const mode=mask===1?2:mask===2?1:want;const q={w,mode};const adaptive=reviewActivity(q,p.v30?.[w.id],review);if(adaptive)q.adaptive=adaptive;qs.push(q);want=mode===1?2:1;}
-  return V45.space(qs,recentAttempts.get(p)||[]);
+  return V46.space(qs,recentAttempts.get(p)||[]);
 }
 function start(ids,review=false){const qs=planQuestions(profile(),ids,review);if(!qs.length)return;if(!review&&typeof P40!=='undefined')qs.forEach((q,i)=>{const a=P40.mixedActivity(q,i);if(a)q.adaptive=a;});branch=null;round={owner:state.active,i:0,review,intro:!review,qs,answer:null,reveal:false,fallback:false,order:[],bonus:null,bonusSeen:[],bonusAuto:false};render();}
 function bonusKind(r){return !r.review&&r.answer&&r.qs.length>=15&&!r.bonusSeen.includes(r.i)&&r.qs.every(q=>lessonOf(q.w.id)===lessonOf(r.qs[0].w.id))?(r.i===4?'match':r.i===14?'verb':null):null;}
