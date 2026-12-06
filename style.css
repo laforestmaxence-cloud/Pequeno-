@@ -126,3 +126,5 @@ button,input,select,textarea{min-height:44px}button:focus-visible,input:focus-vi
 .pequeno35 .j353history small{display:block;color:#526777;margin-top:3px}
 .pequeno35 .junto353 button[data-j353=close]{margin-top:12px}
 @media(prefers-reduced-motion:no-preference){.pequeno35 .j353ok,.pequeno35 .j353error{animation:costa-feedback-in .26s ease-out both}}
+
+.pequeno35 .j354goal{background:#fff3df;border:1px solid #e8c99a;border-radius:14px;padding:12px;color:#66451f;line-height:1.45}
