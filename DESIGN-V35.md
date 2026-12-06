@@ -22,3 +22,6 @@ Huit portraits vectoriels originaux du bébé au senior, avec proportions, vête
 
 ## Lot V3.5.2 — exercices et commerces
 Présentation uniquement : six pictogrammes SVG originaux avec libellés historiques conservés, illustration d'exercice neutre (elle ne révèle aucune réponse), cartes de correction et réussite avec animation courte de 260 ms et texte existant, respect de la réduction de mouvement. Décors vectoriels spécifiques au café, marché, boulangerie et gare du parcours Mon monde : auvent, fenêtre, comptoir et objets différenciés. Les groupes SVG interactifs data-spot d'origine, leurs coordonnées, leurs noms et leur ordre sont conservés dans le DOM ; aucun changement de score ni de déblocage. Les autres ateliers et décors n'ont pas encore été redessinés ; pas de rendu 3D ni de nouvelles ressources externes. Le thème s'applique seulement aux écrans modernes. Captures Chromium de composants à 390 px, non Safari/iPhone réel. Prochain lot : scènes plus immersives et personnages commerçants, ergonomie de toutes les modalités, validation physique.
+
+## V3.5.3
+Bulles Juntos et indication de la personne qui répond, choix lisibles, corrections et progression, aucun changement de l'identité des deux profils. Captures Chromium de composants seulement ; validation iPhone encore requise.

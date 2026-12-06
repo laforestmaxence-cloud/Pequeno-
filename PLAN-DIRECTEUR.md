@@ -1,0 +1,26 @@
+# Pequeño — programme directeur d'apprentissage et Juntos
+
+## Règles non négociables
+Priorité aux interactions longues et utiles, à la méthode de rappel espacé, au vocabulaire fréquent et à une progression réellement mesurée. Inspiration Globish adaptée à l'espagnol (pas une certification CECRL ni une reproduction de programme commercial). Espagnol d'usage en Espagne, variantes régionales identifiées. Deux profils locaux indépendants, pas d'achat, pas de Qwen, pas de modification Today/RaveMap. Aucun nouveau score individuel dans les dialogues communs sans décision explicite. CI et preuve avant publication, rollback, SHA attendu. Lots cohérents et substantiels ; pas de compteur gonflé avec des conjugaisons, des synonymes ou des traductions dupliquées.
+
+## Objectifs à terme — non réalisés
+| Jalon | Mots prioritaires (lemmes uniques vérifiés) | Leçons cumulées (objectif) | Compétences visées |
+|---|---:|---:|---|
+| 1 — survie | 500 | 30 | Saluer, demander, nombres, lieux, besoins |
+| 2 — quotidien | 1500 | 70 | Famille, repas, achats, trajets, hébergement, santé simple |
+| 3 — autonomie | 3000 | 130 | Raconter, expliquer, démarches, travail, opinions |
+| 4 — approfondissement | 5000+ | 200+ | Nuances, argumentation, écoute variée, expressions familières |
+
+Mesurer séparément lemmes, expressions, formes conjuguées, situations, leçons terminées et conversations. Les 480 expressions du parcours principal actuel et les 700 entrées historiques ne doivent pas être additionnées sans déduplication et analyse lexicale. Chaque leçon nouvelle vise 20 à 30 expressions utiles, phrases naturelles, production orale/écrite, compréhension, grammaire et révisions. Aucun niveau garanti par un nombre de mots. Planifier 200 leçons réparties en 10 blocs de 20 : bases, famille et maison, temps et déplacements, commerces, voyages/camping-car, santé et démarches, travail, relations et émotions, récit et opinions, approfondissement. Les 16 leçons actuelles restent stables. Avant d'étendre le déblocage, inventorier les identifiants historiques et tester les migrations.
+
+## Juntos — priorité immédiate
+Dialogues sur un appareil partagé : tours alternés, un joueur lit la question, l'autre répond, puis échange. 15 à 30 tours par scénario, 4 à 6 choix, plusieurs réponses acceptées si appropriées, erreurs explicatives et nouvelle tentative sans pénaliser les acquis. À terme : embranchements répétés avec conséquences, distracteurs plausibles, faux amis, niveau et aide adaptés à chaque profil, récapitulatif et reprise facultative. Plus de 100 scénarios progressivement, pas de génération artificielle répétitive. Premiers sujets : café, camping, restaurant, marché, pharmacie (langue uniquement), transport, loisirs, logement, administration. Favoriser les scénarios réels et simulés sans obligation d'achat.
+
+## Étapes vérifiables
+- V3.5.3 candidat : deux scénarios de 18 tours, choix initial à deux branches, relance spécifique au tour 2, puis parcours guidé convergent ; quatre réponses par tour, cinq au premier dont deux acceptées. 36 tours nominaux, 38 questions distinctes (avec deux relances alternatives), 4 parcours possibles. 9 réponses par personne. Aide textuelle facultative, voix système, récapitulatif par joueur, inversion de l'ordre. Session volontairement volatile, aucun XP, score permanent ni nouvelle sauvegarde. Certains distracteurs sont volontairement simples ; pas de validation exhaustive de la langue ni de dialogues libres.
+- Lot suivant : embranchements aux différents moments, contextes explicites, faux amis réellement crédibles, adaptation par joueur, plus de scénarios de 20 à 30 tours ; tests d'arbre et de cohérence des choix.
+- En parallèle : inventaire dédupliqué du vocabulaire et plan des leçons ; premiers lots de nouvelles leçons complètes, progression préservée et tests de migration.
+- Costa Clara : bulles, contraste, indicateur du joueur, progression et correction animée, mouvement réduit. Continuer les personnages et scènes originales sans dépenses. Test iPhone réel requis.
+
+## Validation
+Contrôles Node de toutes les routes, rejet des actions périmées, unicité des options, alternance, réinitialisation, aucune modification des profils ; Chromium intégré mobile, clavier et navigation ; révision linguistique humaine et tests Safari physiques distincts. Aucune dépense.
