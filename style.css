@@ -83,3 +83,27 @@ button,input,select,textarea{min-height:44px}button:focus-visible,input:focus-vi
 .pequeno35 .costa-stop[data-costa-state=locked] .costa-land{filter:saturate(.6)}
 @media(prefers-reduced-motion:no-preference){.pequeno35 .costa-person{animation:costa-arrive .42s ease-out both}@keyframes costa-arrive{from{transform:translateY(7px);opacity:.7}to{transform:translateY(0);opacity:1}}}
 @media(prefers-reduced-motion:reduce){.pequeno35 .costa-person{animation:none!important}}
+
+/* Costa Clara V3.5.2 — exercise focus, illustrated commerce and navigation. */
+.pequeno35 .p30nav button span svg{display:block;width:24px;height:24px;margin:auto}
+.pequeno35 .p30nav button[aria-current=page]{box-shadow:inset 0 2px 0 #146d66}
+.pequeno35 .costa-exercise-art{display:flex;justify-content:center;margin:0 auto 8px;max-width:180px}
+.pequeno35 .costa-exercise-art svg{width:100%;height:auto;max-height:62px}
+.pequeno35 .exercise{border-top:4px solid #146d66;text-align:center}
+.pequeno35 .lesson-head{position:relative;padding:4px 0}
+.pequeno35 .exercise .choices{margin:14px 0 18px}
+.pequeno35 .exercise .choices button{min-height:54px}
+.pequeno35 .costa-feedback{border-radius:14px;padding:13px 15px;text-align:left;font-weight:750;margin:14px 0 10px;border:1px solid}
+.pequeno35 .costa-ok{background:#e2f1e9;color:#12534a;border-color:#94c8ae}
+.pequeno35 .costa-error{background:#fff0eb;color:#863b2c;border-color:#e3b2a5}
+.pequeno35 .costa-shop-scene{border:1px solid #ddccae;border-radius:18px;display:block;margin:12px 0 18px;width:100%;height:auto}
+.pequeno35 .costa-shop-scene [data-spot] circle{fill:#fffaf0;stroke:#146d66;stroke-width:3}
+.pequeno35 .costa-shop-scene [data-spot] text{fill:#173a51}
+.pequeno35 .costa-shop-scene [data-spot]:focus circle{stroke:#b44736;stroke-width:5}
+.pequeno35 .costa-shop-link{border-left:4px solid #146d66}
+.pequeno35 .costa-shop-link[data-costa-shop=cafe]{border-left-color:#b65e47}
+.pequeno35 .costa-shop-link[data-costa-shop=bakery]{border-left-color:#b8803e}
+.pequeno35 .costa-shop-link[data-costa-shop=station]{border-left-color:#416f91}
+@media(prefers-reduced-motion:no-preference){.pequeno35 .costa-ok{animation:costa-feedback-in .26s ease-out both}.pequeno35 .costa-error{animation:costa-feedback-in .26s ease-out both}@keyframes costa-feedback-in{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}}
+@media(prefers-reduced-motion:reduce){.pequeno35 .costa-feedback{animation:none!important}}
+@media(max-height:460px){.pequeno35 .costa-exercise-art svg{max-height:42px}}
