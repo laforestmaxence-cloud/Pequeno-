@@ -26,6 +26,6 @@ jobs:
       - name: Chromium touch and historical regression
         run: |
           set -eu
-          for script in preview v03-preview v04-preview v05-preview v06-preview v07-preview v08-preview game-v20-preview game-v21-preview game-v211-preview game-v22-preview game-v221-preview game-v222-preview game-v223-preview v30-preview v31-preview v32-preview v35-preview v351-preview v352-preview v353-preview v354-preview v40-preview; do
+          for script in preview v03-preview v04-preview v05-preview v06-preview v07-preview v08-preview game-v20-preview game-v21-preview game-v211-preview game-v22-preview game-v221-preview game-v222-preview game-v223-preview v30-preview v31-preview v32-preview v35-preview v351-preview v352-preview v353-preview v354-preview v40-preview v41-preview; do
             /tmp/pequeno-venv/bin/python "tests/$script.py"
           done

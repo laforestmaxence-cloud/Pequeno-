@@ -32,3 +32,5 @@ Calcul réel via le connecteur GitHub sur les sept catalogues historiques et v30
 
 ## Priorité V4.0 — simplicité avant multiplication des menus
 Parcours unique, quatre onglets, ateliers secondaires, coach 2D et test de positionnement individuel. Le test permet de franchir les leçons faciles sans les présenter comme maîtrisées ; chaque leçon reste rejouable. Poursuivre ensuite des lots substantiels de nouvelles leçons, d'associations/conjugaisons au sein des leçons et de conversations Juntos. Maintenir les objectifs de 200 leçons et 5000 lemmes utiles, non encore atteints.
+
+- V4.1 candidat : 18 leçons principales et 540 expressions, ajout de 60 expressions pratiques et de 2 leçons complètes. Association et conjugaison proposées dans le même parcours, quatrième dialogue de 20 tours avec 3 décisions. Objectifs 200 leçons / 5 000 lemmes maintenus ; inventaire lexical recalculable, pas de nombre de lemmes affirmé.
