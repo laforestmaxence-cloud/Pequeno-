@@ -143,3 +143,5 @@ button,input,select,textarea{min-height:44px}button:focus-visible,input:focus-vi
 
 /* V4.1 — two-column matching and portraits inside Juntos. */
 .pequeno35 .v41pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.pequeno35 .v41pairs>div{display:grid;gap:6px;grid-template-rows:repeat(3,minmax(68px,auto))}.pequeno35 .v41pairs button{min-width:0;width:100%;font-size:.87rem;overflow-wrap:anywhere;padding:10px 7px}.pequeno35 .v41pairs button[aria-pressed=true]{background:#e0efed;border:2px solid #146d66;color:#115e58}.pequeno35 .v41pairs button:disabled{opacity:.55}.pequeno35 .v41bonus>button{margin-top:12px}.pequeno35 .v41bonus .costa-feedback{background:#fff0eb;color:#863b2c;border-color:#e3b2a5}.pequeno35 .v41-duo-person{width:44px;height:49px;vertical-align:middle;margin-right:6px}.pequeno35 .j353roles>span{display:flex;align-items:center;min-width:0}
+
+.pequeno35 .v40coach{position:relative;overflow:hidden}.pequeno35 .v40coach svg{filter:drop-shadow(0 3px 2px #173a5120)}.pequeno35 .v40coach span{background:#fff;border-radius:14px;padding:8px 12px}.pequeno35 .v41-duo-person{background:#e7f2ef;border-radius:50%;padding:2px}
