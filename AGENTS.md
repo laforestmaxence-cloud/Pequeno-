@@ -21,3 +21,5 @@
 
 
 - V3.0 : priorité pédagogique et 2D. Ne pas réintroduire de moteur 3D en production. Conserver les branches d'archive et de secours, les données V2 et les 700 entrées historiques. Nouvelles compétences dans `v30.js`, état `profile.v30` validé au schéma 7. Progression linéaire et mots fondamentaux avant mobilier. Exécuter `node --test tests/*.test.cjs`, les 14 scripts de régression Chromium (legacy isolée via build_preview.py) et `python tests/v30-preview.py`. Signaler les limites navigateur. Publication sur gh-pages uniquement après contrôle des fichiers et SHA attendu ; aucune dépense ni Today.
+
+- V3.1 : préserver les identifiants du parcours obligatoire et l'état v30 ; modules facultatifs dans v31.js, état de session isolé par profil. Réexécuter aussi tests/v31-preview.py et les tests Node, vérifier le cache et le verrouillage des modules. Ne pas annoncer la sauvegarde des scores complémentaires avant implémentation.

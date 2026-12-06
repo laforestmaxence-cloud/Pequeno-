@@ -1,0 +1,3 @@
+PASS écoute avec texte facultatif, construction de phrase, aucun changement des acquis
+PASS isolation profils et commerce verrouillé
+PASS café interactif et quatre produits/expressions, illustration SVG
