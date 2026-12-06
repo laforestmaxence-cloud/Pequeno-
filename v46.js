@@ -53,14 +53,14 @@ No se deja tocar las patas fácilmente|Il ne se laisse pas facilement toucher le
 ¿Puede explicarme las indicaciones más despacio?|Pouvez-vous m’expliquer les consignes plus lentement ?
 ¿Me dará las instrucciones por escrito?|Me donnerez-vous les instructions par écrit ?
 ¿Qué señales debo vigilar en casa?|Quels signes dois-je surveiller à la maison ?
-¿A qué número llamo si empeora?|À quel numéro dois-je appeler si son état empire ?
+¿A qué número llamo si empeora?|Quel numéro dois-je appeler si son état empire ?
 ¿Cuándo tenemos que volver a consulta?|Quand devons-nous revenir en consultation ?
 ¿Puedo solicitar una copia del informe veterinario?|Puis-je demander une copie du rapport vétérinaire ?
 Quisiera conocer el presupuesto de la consulta|Je voudrais connaître le devis de la consultation
 Voy a seguir las indicaciones del veterinario|Je vais suivre les consignes du vétérinaire
 Gracias por tratarlo con tanta paciencia|Merci de le traiter avec autant de patience`],['Vêtements et retours','Me queda + adjectif décrit comment un vêtement nous va.',`Busco una camisa de manga larga|Je cherche une chemise à manches longues
 ¿Tiene este modelo en otra talla?|Avez-vous ce modèle dans une autre taille ?
-Me queda demasiado estrecho de hombros|Il est trop serré aux épaules
+La camisa me queda demasiado estrecha de hombros|La chemise est trop serrée aux épaules
 Estos pantalones me quedan largos|Ce pantalon est trop long pour moi
 ¿Dónde están los probadores de ropa?|Où sont les cabines d’essayage ?
 ¿Puedo probarme las dos chaquetas?|Puis-je essayer les deux vestes ?

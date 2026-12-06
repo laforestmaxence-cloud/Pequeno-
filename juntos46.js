@@ -29,7 +29,7 @@ const shop=`¿Qué tipo de prenda busca?|Quel type de vêtement cherchez-vous ?|
 ¿Qué tal le queda?|Comment vous va-t-il ?|Me queda un poco grande.|Il est un peu grand pour moi.|Me queda demasiado pequeño.|Me queda perfecto.|No me lo he probado.|Le vêtement est un peu grand.
 ¿Quiere probar una talla menos?|Voulez-vous essayer une taille en dessous ?|Sí, por favor.|Oui, s’il vous plaît.|No, una talla más.|No, me voy ahora.|Sí, dos tallas más.|Acceptez une taille en dessous.
 ¿Le gusta más esta talla?|Cette taille vous plaît-elle davantage ?|Sí, esta me queda mejor.|Oui, celle-ci me va mieux.|No, me queda peor.|No, no me la he probado.|Sí, pero me queda enorme.|La nouvelle taille vous convient mieux.
-¿Le enseño otro color?|Vous montré-je une autre couleur ?|No, prefiero quedarme con el azul.|Non, je préfère garder le bleu.|Sí, quiero el rojo.|Sí, quiero el amarillo.|No, prefiero el verde.|Gardez le bleu.
+¿Le enseño otro color?|Voulez-vous que je vous montre une autre couleur ?|No, prefiero quedarme con el azul.|Non, je préfère garder le bleu.|Sí, quiero el rojo.|Sí, quiero el amarillo.|No, prefiero el verde.|Gardez le bleu.
 ¿Cuál es el precio de esta prenda?|Quel est le prix de ce vêtement ?|Cuarenta euros.|Quarante euros.|Catorce euros.|Cuatro euros.|Ciento cuarenta euros.|Prix fictif : 40 euros.
 ¿Qué prenda se lleva al final?|Quel vêtement prenez-vous finalement ?|La chaqueta azul oscuro.|La veste bleu foncé.|La falda azul oscuro.|El abrigo amarillo.|Los zapatos rojos.|Rappelez le vêtement choisi.
 ¿Necesita una bolsa?|Avez-vous besoin d’un sac ?|No, llevo mi propia bolsa.|Non, j’ai mon propre sac.|Sí, necesito una bolsa grande.|Sí, necesito dos bolsas.|No, quiero dejar la compra aquí.|Vous avez votre propre sac.
