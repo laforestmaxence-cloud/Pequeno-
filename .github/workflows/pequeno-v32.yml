@@ -1,0 +1,31 @@
+name: Pequeno V3 validation
+on:
+  push:
+    branches: ['dev/v32']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    container: node:22-bookworm
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Node regression
+        run: node --test tests/*.test.cjs
+      - name: Install free browser tools
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends chromium python3 python3-venv fonts-liberation
+          python3 -m venv /tmp/pequeno-venv
+          /tmp/pequeno-venv/bin/pip install --disable-pip-version-check playwright==1.51.1
+          mkdir -p /mnt/data
+      - name: Chromium touch and historical regression
+        run: |
+          set -eu
+          for script in preview v03-preview v04-preview v05-preview v06-preview v07-preview v08-preview game-v20-preview game-v21-preview game-v211-preview game-v22-preview game-v221-preview game-v222-preview game-v223-preview v30-preview v31-preview v32-preview; do
+            /tmp/pequeno-venv/bin/python "tests/$script.py"
+          done
