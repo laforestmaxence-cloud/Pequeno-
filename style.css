@@ -22,3 +22,8 @@ button,input,select,textarea{min-height:44px}button:focus-visible,input:focus-vi
 
 /* V2.2.1: leave the focused object visible; the discovery strip does not cover the canvas. */
 .game-stage22.has3d #gamequiz20:not(:empty):has(.inspect22){position:relative;inset:auto;max-height:none;overflow:visible;margin-top:6px;box-shadow:none}.game-stage22.has3d .inspect22{padding:9px 12px;gap:4px}.inspect22 .inspect-top22 button{min-height:44px}
+
+/* V3 warm Mediterranean 2D */
+.p30hero{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px;border-radius:26px;background:#dce7cb;margin-bottom:16px;color:#314e3b}.p30hero h1{font-size:clamp(1.7rem,6vw,2.7rem)}.p30hero small{font-weight:750}.p30hero svg{flex-shrink:0}.p30stage{margin:12px 0}.p30step{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:#fff6e8;border:1px solid #e8d9c2;margin:8px 0}.p30step small{margin-left:auto;font-size:.73rem;color:#596b5c}.p30step:disabled{opacity:.55}.p30phrase{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid #e6dac5}.p30phrase small{grid-column:1;color:#596b5c}.p30phrase button{grid-column:2;grid-row:1/3}.p30nav button{font-size:10px;padding:5px 2px;min-width:0;flex:1}.p30nav button span{font-size:20px;display:block}.p30nav button[aria-current=page]{color:#306345;background:#dbe8cf}.p30nav{gap:1px}.p30stage h2{color:#874b37}.card svg[role=img]{width:100%;height:auto}.p30hero+section{margin-bottom:20px}
+
+.p30scene{width:100%;height:auto}.p30scene [data-spot]{cursor:pointer}.p30scene [data-spot]:focus circle{stroke:#283e31;stroke-width:5}.p30selected{padding:14px;background:#dce7cb;border-radius:16px;margin:12px 0}.p30selected b{font-size:1.35rem}.p30selected p{margin:4px 0}
