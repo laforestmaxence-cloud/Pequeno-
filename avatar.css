@@ -3,3 +3,5 @@
 .pequeno35 [data-avatar-mood=listen] .avatar43-face{opacity:.9}.pequeno35 [data-avatar-mood=listen]{border-style:dashed}.pequeno35 [data-avatar-mood=retry] .avatar43-face{outline-color:#a66b42}@media(prefers-reduced-motion:no-preference){.pequeno35 [data-avatar-mood=retry] .avatar43-face{animation:avatar45-nod .24s ease-out both}@keyframes avatar45-nod{0%{transform:rotate(-3deg)}100%{transform:rotate(0)}}}
 
 .pequeno35 .v40coach[data-avatar-mood=listen] .avatar43-face{outline:2px solid #537da4;border-radius:50%;opacity:1}.pequeno35 .j353roles>span[data-avatar-mood=listen]{opacity:.85}@media(prefers-reduced-motion:reduce){.pequeno35 .v40coach .avatar43-face{transition:none!important}}
+
+.pequeno35 .v40coach[data-avatar-mood=think] .avatar43-face{outline:2px solid #9a7a4e;border-radius:50%}
