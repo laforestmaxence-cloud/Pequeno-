@@ -51,7 +51,34 @@ with sync_playwright() as p:
    route={0:mask&1,4:(mask>>1)&1,9:(mask>>2)&1}.get(i,0)
    right=next(k for k,o in enumerate(model['options']) if o['ok'] and o['branch']==route)
    page.locator(f'[data-j353="answer:{i}:{right}"]').tap();page.locator(f'[data-j353="next:{i}"]').tap()
-  expect(page.get_by_role('heading',name='¡Enhorabuena!')).to_be_visible();assert page.locator('.j353history p').count()==24;assert page.evaluate('JSON.stringify(state)')==before
+  expect(page.get_by_role('heading',name='¡Enhorabuena!')).to_be_visible();assert page.locator('.j353history p').count()==20;assert page.evaluate('JSON.stringify(state)')==before
+  page.locator('[data-j353=close]').tap()
+  for scenario in ['market43','museum43']:
+   page.locator(f'[data-j353="start:{scenario}"]').tap()
+   routes={0:1,7:1} if scenario=='market43' else {0:1,4:1}
+   if width==320:routes={k:0 for k in routes}
+   first=page.evaluate('state.active')
+   for i in range(20):
+    model=page.evaluate('([id,i,first,routes])=>Juntos353.turn({id,i,first,routes})',[scenario,i,first,routes])
+    expect(page.locator('.j353bubble p').first).to_have_text(model['es'])
+    assert page.locator('.avatar43-face').count()==2
+    active=page.locator('.j353roles [aria-current=true]')
+    expect(active).to_have_attribute('data-avatar-mood','ready')
+    if i==0:
+     wrong=next(k for k,o in enumerate(model['options']) if not o['ok'])
+     page.locator(f'[data-j353="answer:{i}:{wrong}"]').tap()
+     expect(active).to_have_attribute('data-avatar-mood','retry')
+     assert page.locator('[data-j353^="next:"]').count()==0
+    right=next(k for k,o in enumerate(model['options']) if o['ok'] and o['branch']==routes.get(i,0))
+    page.locator(f'[data-j353="answer:{i}:{right}"]').tap()
+    expect(active).to_have_attribute('data-avatar-mood','success')
+    assert active.locator('svg').evaluate('(e)=>getComputedStyle(e).animationName')=='none'
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(scenario,width,i)
+    page.locator(f'[data-j353="next:{i}"]').tap()
+   expect(page.get_by_role('heading',name='¡Enhorabuena!')).to_be_visible()
+   assert page.locator('.j353history p').count()==20
+   assert page.evaluate('JSON.stringify(state)')==before
+   page.locator('[data-j353=close]').tap()
   assert not errors,errors;print('PASS new lesson 30 expressions, in-lesson association and cloze, four tabs, 20 alternating train turns, profiles',width,height)
   page.close()
  b.close()

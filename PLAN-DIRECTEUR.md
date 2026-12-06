@@ -40,3 +40,10 @@ V4.2 candidat : 20 leçons, 600 expressions principales. Objectif 200 leçons et
 V4.2 publiée après CI complète : 20 leçons, 600 expressions. Priorité suivante : dialogues longs, nouveaux portraits et enrichissement lexical.
 
 V4.3 candidat : 24 leçons, 720 expressions principales, sans revendication de lemmes. Objectifs à long terme inchangés.
+
+
+## V4.3 — conversations et avatars (candidat)
+- Deux scénarios Juntos, marché et musée, 20 tours chacun, 4 choix ordinaires et 5 aux décisions, 2 bifurcations indépendantes par scénario modifiant réellement la relance. Total : 6 scénarios, 114 tours nominaux, 8 nouvelles routes et 16 combinaisons route/joueur. Prix, horaires et musée fictifs. Aucun XP individuel ni stockage nouveau.
+- Avatars SVG 2D : attente, réussite, nouvel essai ; réactions visibles sur le joueur actif et le coach, animation légère désactivée avec mouvement réduit. Quatre onglets et 24 leçons/720 expressions conservés. Le stockage des profils n'est pas modifié.
+- 17 tests Node locaux réussis sur le contrat de transitions reconstruit et les expressions ; trois maquettes Chromium (320×568, 390×844, 844×390) réussies. Tests Node ajoutés au moteur réel et parcours Chromium intégrés aux régressions existantes. Correction du compteur de l'historique du train : 20 tours, pas 24 leçons. Empreintes locales Git : juntos43.js e97e4164321bc95d5a0ac51957a7598101245c60, avatar43.js ad4d320467294cef50ed9bf95ec952f4089077dd, avatar.css 3ca53bfa4a0949db50ebd6738177d10c63fe843c. CI complète et contrôle physique iPhone 11 restent distincts. Aucune publication publique avant validation.
+- Suite : inventaire lexical lemmatisé et vérifié, paliers 500/1500/3000/5000 lemmes réellement distincts ; 200+ leçons, 100 dialogues, alternance traduction/écoute/écrit/association/conjugaison/reconstruction, éviter répétition inverse immédiate. Pas de 3D, dépenses, Qwen, Codex ou Today/RaveMap.
