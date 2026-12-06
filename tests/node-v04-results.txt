@@ -1,0 +1,208 @@
+TAP version 13
+# Subtest: 100 entrées uniques, 20 par lieu
+ok 1 - 100 entrées uniques, 20 par lieu
+  ---
+  duration_ms: 1.180566
+  type: 'test'
+  ...
+# Subtest: profils indépendants
+ok 2 - profils indépendants
+  ---
+  duration_ms: 0.516326
+  type: 'test'
+  ...
+# Subtest: deux modalités requises pour consolider
+ok 3 - deux modalités requises pour consolider
+  ---
+  duration_ms: 1.559378
+  type: 'test'
+  ...
+# Subtest: évolution uniquement après 100 mots consolidés
+ok 4 - évolution uniquement après 100 mots consolidés
+  ---
+  duration_ms: 0.39421
+  type: 'test'
+  ...
+# Subtest: erreur sans XP et rappel immédiat
+ok 5 - erreur sans XP et rappel immédiat
+  ---
+  duration_ms: 0.19983
+  type: 'test'
+  ...
+# Subtest: rappels espacés après réussite
+ok 6 - rappels espacés après réussite
+  ---
+  duration_ms: 0.238542
+  type: 'test'
+  ...
+# Subtest: sauvegarde et relecture
+ok 7 - sauvegarde et relecture
+  ---
+  duration_ms: 1.070599
+  type: 'test'
+  ...
+# Subtest: corruption et stockage indisponible signalés
+ok 8 - corruption et stockage indisponible signalés
+  ---
+  duration_ms: 0.196776
+  type: 'test'
+  ...
+# Subtest: import invalide refusé
+ok 9 - import invalide refusé
+  ---
+  duration_ms: 0.298364
+  type: 'test'
+  ...
+# Subtest: normalisation préserve ñ et accents
+ok 10 - normalisation préserve ñ et accents
+  ---
+  duration_ms: 0.723128
+  type: 'test'
+  ...
+# Subtest: QCM contient exactement une bonne réponse
+ok 11 - QCM contient exactement une bonne réponse
+  ---
+  duration_ms: 33.131637
+  type: 'test'
+  ...
+# Subtest: 200 identifiants stables, 200 termes uniques, 40 par zone
+ok 12 - 200 identifiants stables, 200 termes uniques, 40 par zone
+  ---
+  duration_ms: 2.438
+  type: 'test'
+  ...
+# Subtest: ancienne sauvegarde migrée sans perte et sans faux placement
+ok 13 - ancienne sauvegarde migrée sans perte et sans faux placement
+  ---
+  duration_ms: 0.560591
+  type: 'test'
+  ...
+# Subtest: ancien schéma refuse un mot hors catalogue
+ok 14 - ancien schéma refuse un mot hors catalogue
+  ---
+  duration_ms: 0.360861
+  type: 'test'
+  ...
+# Subtest: nouveaux mots enregistrés et rechargés sur bon profil
+ok 15 - nouveaux mots enregistrés et rechargés sur bon profil
+  ---
+  duration_ms: 1.04515
+  type: 'test'
+  ...
+# Subtest: placement différencié sans XP ni validation automatique
+ok 16 - placement différencié sans XP ni validation automatique
+  ---
+  duration_ms: 0.209517
+  type: 'test'
+  ...
+# Subtest: adaptation favorise anciens mots en débutant et rappels dus
+ok 17 - adaptation favorise anciens mots en débutant et rappels dus
+  ---
+  duration_ms: 0.980618
+  type: 'test'
+  ...
+# Subtest: adaptation évolue avec consolidation
+ok 18 - adaptation évolue avec consolidation
+  ---
+  duration_ms: 0.243941
+  type: 'test'
+  ...
+# Subtest: QCM sur tout le catalogue : bonne réponse unique
+ok 19 - QCM sur tout le catalogue : bonne réponse unique
+  ---
+  duration_ms: 17.124834
+  type: 'test'
+  ...
+# Subtest: défis indépendants, idempotents et sans XP
+ok 20 - défis indépendants, idempotents et sans XP
+  ---
+  duration_ms: 0.485233
+  type: 'test'
+  ...
+# Subtest: avatar et placement invalides refusés
+ok 21 - avatar et placement invalides refusés
+  ---
+  duration_ms: 0.433947
+  type: 'test'
+  ...
+# Subtest: confirmation de défi invalide ou dupliquée refusée
+ok 22 - confirmation de défi invalide ou dupliquée refusée
+  ---
+  duration_ms: 0.163431
+  type: 'test'
+  ...
+# Subtest: 300 entrées distinctes, 60 par lieu, identifiants stables
+ok 23 - 300 entrées distinctes, 60 par lieu, identifiants stables
+  ---
+  duration_ms: 1.362945
+  type: 'test'
+  ...
+# Subtest: 300 QCM, deux directions, choix distincts
+ok 24 - 300 QCM, deux directions, choix distincts
+  ---
+  duration_ms: 33.972905
+  type: 'test'
+  ...
+# Subtest: 15 situations, 30 embranchements distincts et complets
+ok 25 - 15 situations, 30 embranchements distincts et complets
+  ---
+  duration_ms: 0.391906
+  type: 'test'
+  ...
+# Subtest: 8 exercices de grammaire, trois choix et correction
+ok 26 - 8 exercices de grammaire, trois choix et correction
+  ---
+  duration_ms: 0.129656
+  type: 'test'
+  ...
+# Subtest: migration V2 sans perte des progrès, avatar, défi et placement
+ok 27 - migration V2 sans perte des progrès, avatar, défi et placement
+  ---
+  duration_ms: 1.133683
+  type: 'test'
+  ...
+# Subtest: V3 accepte 300, refuse 301, V2 refuse 201
+ok 28 - V3 accepte 300, refuse 301, V2 refuse 201
+  ---
+  duration_ms: 0.315641
+  type: 'test'
+  ...
+# Subtest: rappel différé ne progresse pas avant échéance
+ok 29 - rappel différé ne progresse pas avant échéance
+  ---
+  duration_ms: 0.417781
+  type: 'test'
+  ...
+# Subtest: erreur et indice réinitialisent la mémoire à 10 min
+ok 30 - erreur et indice réinitialisent la mémoire à 10 min
+  ---
+  duration_ms: 0.116622
+  type: 'test'
+  ...
+# Subtest: intervalle plafonné à 30 jours
+ok 31 - intervalle plafonné à 30 jours
+  ---
+  duration_ms: 0.53105
+  type: 'test'
+  ...
+# Subtest: isolation et sauvegarde des exercices
+ok 32 - isolation et sauvegarde des exercices
+  ---
+  duration_ms: 0.608253
+  type: 'test'
+  ...
+# Subtest: refus des clés et états invalides
+ok 33 - refus des clés et états invalides
+  ---
+  duration_ms: 0.296419
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 105.771083

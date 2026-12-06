@@ -1,0 +1,490 @@
+TAP version 13
+# Subtest: 100 entrées uniques, 20 par lieu
+ok 1 - 100 entrées uniques, 20 par lieu
+  ---
+  duration_ms: 1.727713
+  type: 'test'
+  ...
+# Subtest: profils indépendants
+ok 2 - profils indépendants
+  ---
+  duration_ms: 1.887197
+  type: 'test'
+  ...
+# Subtest: deux modalités requises pour consolider
+ok 3 - deux modalités requises pour consolider
+  ---
+  duration_ms: 0.243461
+  type: 'test'
+  ...
+# Subtest: évolution uniquement après 100 mots consolidés
+ok 4 - évolution uniquement après 100 mots consolidés
+  ---
+  duration_ms: 0.911729
+  type: 'test'
+  ...
+# Subtest: erreur sans XP et rappel immédiat
+ok 5 - erreur sans XP et rappel immédiat
+  ---
+  duration_ms: 0.360579
+  type: 'test'
+  ...
+# Subtest: rappels espacés après réussite
+ok 6 - rappels espacés après réussite
+  ---
+  duration_ms: 0.189585
+  type: 'test'
+  ...
+# Subtest: sauvegarde et relecture
+ok 7 - sauvegarde et relecture
+  ---
+  duration_ms: 1.756676
+  type: 'test'
+  ...
+# Subtest: corruption et stockage indisponible signalés
+ok 8 - corruption et stockage indisponible signalés
+  ---
+  duration_ms: 0.228308
+  type: 'test'
+  ...
+# Subtest: import invalide refusé
+ok 9 - import invalide refusé
+  ---
+  duration_ms: 0.259474
+  type: 'test'
+  ...
+# Subtest: normalisation préserve ñ et accents
+ok 10 - normalisation préserve ñ et accents
+  ---
+  duration_ms: 0.48517
+  type: 'test'
+  ...
+# Subtest: QCM contient exactement une bonne réponse
+ok 11 - QCM contient exactement une bonne réponse
+  ---
+  duration_ms: 27.197093
+  type: 'test'
+  ...
+# Subtest: new and migrated profiles start baby, XP cannot unlock
+ok 12 - new and migrated profiles start baby, XP cannot unlock
+  ---
+  duration_ms: 1.864144
+  type: 'test'
+  ...
+# Subtest: six distinct competencies unlock salon, no regression or cross profile
+ok 13 - six distinct competencies unlock salon, no regression or cross profile
+  ---
+  duration_ms: 1.13875
+  type: 'test'
+  ...
+# Subtest: reject malformed or premature imported progress
+ok 14 - reject malformed or premature imported progress
+  ---
+  duration_ms: 0.310239
+  type: 'test'
+  ...
+# Subtest: service worker caches complete same-version shell and serves offline without network
+ok 15 - service worker caches complete same-version shell and serves offline without network
+  ---
+  duration_ms: 4.456475
+  type: 'test'
+  ...
+# Subtest: login HTML instead of JS aborts new cache, retains previous version
+ok 16 - login HTML instead of JS aborts new cache, retains previous version
+  ---
+  duration_ms: 1.909491
+  type: 'test'
+  ...
+# Subtest: service worker ignores external, unknown and non-GET traffic
+ok 17 - service worker ignores external, unknown and non-GET traffic
+  ---
+  duration_ms: 2.328589
+  type: 'test'
+  ...
+# Subtest: 200 identifiants stables, 200 termes uniques, 40 par zone
+ok 18 - 200 identifiants stables, 200 termes uniques, 40 par zone
+  ---
+  duration_ms: 2.101933
+  type: 'test'
+  ...
+# Subtest: ancienne sauvegarde migrée sans perte et sans faux placement
+ok 19 - ancienne sauvegarde migrée sans perte et sans faux placement
+  ---
+  duration_ms: 1.329922
+  type: 'test'
+  ...
+# Subtest: ancien schéma refuse un mot hors catalogue
+ok 20 - ancien schéma refuse un mot hors catalogue
+  ---
+  duration_ms: 0.706961
+  type: 'test'
+  ...
+# Subtest: nouveaux mots enregistrés et rechargés sur bon profil
+ok 21 - nouveaux mots enregistrés et rechargés sur bon profil
+  ---
+  duration_ms: 1.479847
+  type: 'test'
+  ...
+# Subtest: placement différencié sans XP ni validation automatique
+ok 22 - placement différencié sans XP ni validation automatique
+  ---
+  duration_ms: 0.490502
+  type: 'test'
+  ...
+# Subtest: adaptation favorise anciens mots en débutant et rappels dus
+ok 23 - adaptation favorise anciens mots en débutant et rappels dus
+  ---
+  duration_ms: 1.535702
+  type: 'test'
+  ...
+# Subtest: adaptation évolue avec consolidation
+ok 24 - adaptation évolue avec consolidation
+  ---
+  duration_ms: 0.510043
+  type: 'test'
+  ...
+# Subtest: QCM sur tout le catalogue : bonne réponse unique
+ok 25 - QCM sur tout le catalogue : bonne réponse unique
+  ---
+  duration_ms: 18.86597
+  type: 'test'
+  ...
+# Subtest: défis indépendants, idempotents et sans XP
+ok 26 - défis indépendants, idempotents et sans XP
+  ---
+  duration_ms: 0.881912
+  type: 'test'
+  ...
+# Subtest: avatar et placement invalides refusés
+ok 27 - avatar et placement invalides refusés
+  ---
+  duration_ms: 0.890007
+  type: 'test'
+  ...
+# Subtest: confirmation de défi invalide ou dupliquée refusée
+ok 28 - confirmation de défi invalide ou dupliquée refusée
+  ---
+  duration_ms: 0.326411
+  type: 'test'
+  ...
+# Subtest: 300 entrées distinctes, 60 par lieu, identifiants stables
+ok 29 - 300 entrées distinctes, 60 par lieu, identifiants stables
+  ---
+  duration_ms: 2.039486
+  type: 'test'
+  ...
+# Subtest: 300 QCM, deux directions, choix distincts
+ok 30 - 300 QCM, deux directions, choix distincts
+  ---
+  duration_ms: 46.079129
+  type: 'test'
+  ...
+# Subtest: 15 situations, 30 embranchements distincts et complets
+ok 31 - 15 situations, 30 embranchements distincts et complets
+  ---
+  duration_ms: 0.614019
+  type: 'test'
+  ...
+# Subtest: 8 exercices de grammaire, trois choix et correction
+ok 32 - 8 exercices de grammaire, trois choix et correction
+  ---
+  duration_ms: 0.191632
+  type: 'test'
+  ...
+# Subtest: migration V2 sans perte des progrès, avatar, défi et placement
+ok 33 - migration V2 sans perte des progrès, avatar, défi et placement
+  ---
+  duration_ms: 3.220811
+  type: 'test'
+  ...
+# Subtest: V3 accepte 300, refuse 301, V2 refuse 201
+ok 34 - V3 accepte 300, refuse 301, V2 refuse 201
+  ---
+  duration_ms: 0.44419
+  type: 'test'
+  ...
+# Subtest: rappel différé ne progresse pas avant échéance
+ok 35 - rappel différé ne progresse pas avant échéance
+  ---
+  duration_ms: 0.913832
+  type: 'test'
+  ...
+# Subtest: erreur et indice réinitialisent la mémoire à 10 min
+ok 36 - erreur et indice réinitialisent la mémoire à 10 min
+  ---
+  duration_ms: 0.230329
+  type: 'test'
+  ...
+# Subtest: intervalle plafonné à 30 jours
+ok 37 - intervalle plafonné à 30 jours
+  ---
+  duration_ms: 0.709958
+  type: 'test'
+  ...
+# Subtest: isolation et sauvegarde des exercices
+ok 38 - isolation et sauvegarde des exercices
+  ---
+  duration_ms: 0.99701
+  type: 'test'
+  ...
+# Subtest: refus des clés et états invalides
+ok 39 - refus des clés et états invalides
+  ---
+  duration_ms: 0.412628
+  type: 'test'
+  ...
+# Subtest: 400 entrées uniques, 80 par lieu, identifiants historiques inchangés
+ok 40 - 400 entrées uniques, 80 par lieu, identifiants historiques inchangés
+  ---
+  duration_ms: 1.485886
+  type: 'test'
+  ...
+# Subtest: QCM dans les deux sens sur toutes les nouvelles entrées
+ok 41 - QCM dans les deux sens sur toutes les nouvelles entrées
+  ---
+  duration_ms: 17.841217
+  type: 'test'
+  ...
+# Subtest: migration V3 préserve mots, voix, placement, défis, avatar, XP et profil actif
+ok 42 - migration V3 préserve mots, voix, placement, défis, avatar, XP et profil actif
+  ---
+  duration_ms: 1.602312
+  type: 'test'
+  ...
+# Subtest: frontière des schémas : V4 accepte 400 et V3 refuse 301
+ok 43 - frontière des schémas : V4 accepte 400 et V3 refuse 301
+  ---
+  duration_ms: 0.394265
+  type: 'test'
+  ...
+# Subtest: quatre stades ludiques et XP seul insuffisant
+ok 44 - quatre stades ludiques et XP seul insuffisant
+  ---
+  duration_ms: 1.67791
+  type: 'test'
+  ...
+# Subtest: déblocages aux seuils exacts, pas aux XP, choix isolés
+ok 45 - déblocages aux seuils exacts, pas aux XP, choix isolés
+  ---
+  duration_ms: 1.882272
+  type: 'test'
+  ...
+# Subtest: décorations inconnues et choix verrouillés importés refusés
+ok 46 - décorations inconnues et choix verrouillés importés refusés
+  ---
+  duration_ms: 0.18702
+  type: 'test'
+  ...
+# Subtest: interactions huit objets, sans XP, erreur et répétition sans gain double
+ok 47 - interactions huit objets, sans XP, erreur et répétition sans gain double
+  ---
+  duration_ms: 0.78305
+  type: 'test'
+  ...
+# Subtest: mission facultative : après 30 jours aucune perte, pas de série, nouveau jour
+ok 48 - mission facultative : après 30 jours aucune perte, pas de série, nouveau jour
+  ---
+  duration_ms: 0.346665
+  type: 'test'
+  ...
+# Subtest: sauvegarde V4 des choix et découvertes sur deux profils
+ok 49 - sauvegarde V4 des choix et découvertes sur deux profils
+  ---
+  duration_ms: 0.608824
+  type: 'test'
+  ...
+# Subtest: refus des découvertes falsifiées ou dupliquées et dates impossibles
+ok 50 - refus des découvertes falsifiées ou dupliquées et dates impossibles
+  ---
+  duration_ms: 0.271496
+  type: 'test'
+  ...
+# Subtest: 500 entrées distinctes, identifiants stables, 100 par zone
+ok 51 - 500 entrées distinctes, identifiants stables, 100 par zone
+  ---
+  duration_ms: 1.465702
+  type: 'test'
+  ...
+# Subtest: 15 scénarios supplémentaires, 30 branches complètes
+ok 52 - 15 scénarios supplémentaires, 30 branches complètes
+  ---
+  duration_ms: 0.353477
+  type: 'test'
+  ...
+# Subtest: migration V4 conserve intégralement les profils et le profil actif
+ok 53 - migration V4 conserve intégralement les profils et le profil actif
+  ---
+  duration_ms: 5.216565
+  type: 'test'
+  ...
+# Subtest: frontières V5 : 500 mots, 30 dialogues, écoute 500
+ok 54 - frontières V5 : 500 mots, 30 dialogues, écoute 500
+  ---
+  duration_ms: 0.365868
+  type: 'test'
+  ...
+# Subtest: accord de deux profils pour la décoration exacte
+ok 55 - accord de deux profils pour la décoration exacte
+  ---
+  duration_ms: 0.302692
+  type: 'test'
+  ...
+# Subtest: nouvelle proposition invalide l’ancienne, refus et retrait sans mutation
+ok 56 - nouvelle proposition invalide l’ancienne, refus et retrait sans mutation
+  ---
+  duration_ms: 0.179723
+  type: 'test'
+  ...
+# Subtest: mission commune exige deux rôles, sans double récompense ni XP
+ok 57 - mission commune exige deux rôles, sans double récompense ni XP
+  ---
+  duration_ms: 0.427223
+  type: 'test'
+  ...
+# Subtest: sauvegarde couple : rechargement, proposition et progrès séparés
+ok 58 - sauvegarde couple : rechargement, proposition et progrès séparés
+  ---
+  duration_ms: 0.361351
+  type: 'test'
+  ...
+# Subtest: refus des identifiants inconnus et sauvegardes falsifiées
+ok 59 - refus des identifiants inconnus et sauvegardes falsifiées
+  ---
+  duration_ms: 0.516677
+  type: 'test'
+  ...
+# Subtest: 600 distinct entries, stable IDs, 120 per zone
+ok 60 - 600 distinct entries, stable IDs, 120 per zone
+  ---
+  duration_ms: 6.412017
+  type: 'test'
+  ...
+# Subtest: 15 additional branching conversations
+ok 61 - 15 additional branching conversations
+  ---
+  duration_ms: 1.115216
+  type: 'test'
+  ...
+# Subtest: migration preserves whole couple and profiles
+ok 62 - migration preserves whole couple and profiles
+  ---
+  duration_ms: 2.093221
+  type: 'test'
+  ...
+# Subtest: new boundaries, no unknown ids
+ok 63 - new boundaries, no unknown ids
+  ---
+  duration_ms: 0.825031
+  type: 'test'
+  ...
+# Subtest: journal validation and isolation
+ok 64 - journal validation and isolation
+  ---
+  duration_ms: 0.985825
+  type: 'test'
+  ...
+# Subtest: immersion automatic and overrides independent
+ok 65 - immersion automatic and overrides independent
+  ---
+  duration_ms: 0.233011
+  type: 'test'
+  ...
+# Subtest: adventures idempotent and no XP
+ok 66 - adventures idempotent and no XP
+  ---
+  duration_ms: 0.372687
+  type: 'test'
+  ...
+# Subtest: reject malformed journals and save roundtrip
+ok 67 - reject malformed journals and save roundtrip
+  ---
+  duration_ms: 0.513242
+  type: 'test'
+  ...
+# Subtest: 700 unique entries, stable IDs and 140 per zone
+ok 68 - 700 unique entries, stable IDs and 140 per zone
+  ---
+  duration_ms: 2.796046
+  type: 'test'
+  ...
+# Subtest: 15 additional dialogues and IDs
+ok 69 - 15 additional dialogues and IDs
+  ---
+  duration_ms: 0.306366
+  type: 'test'
+  ...
+# Subtest: schema 6 migration preserves journal, couple and words
+ok 70 - schema 6 migration preserves journal, couple and words
+  ---
+  duration_ms: 1.856885
+  type: 'test'
+  ...
+# Subtest: schema 7 allows 700 words and 60 dialogues only
+ok 71 - schema 7 allows 700 words and 60 dialogues only
+  ---
+  duration_ms: 0.593075
+  type: 'test'
+  ...
+# Subtest: first commit and stale compare fail without changing storage
+ok 72 - first commit and stale compare fail without changing storage
+  ---
+  duration_ms: 0.511999
+  type: 'test'
+  ...
+# Subtest: backup restores last valid revision, does not overwrite automatically
+ok 73 - backup restores last valid revision, does not overwrite automatically
+  ---
+  duration_ms: 0.144729
+  type: 'test'
+  ...
+# Subtest: invalid candidate leaves both copies intact
+ok 74 - invalid candidate leaves both copies intact
+  ---
+  duration_ms: 0.23946
+  type: 'test'
+  ...
+# Subtest: encrypted export roundtrip and wrong password
+ok 75 - encrypted export roundtrip and wrong password
+  ---
+  duration_ms: 377.397294
+  type: 'test'
+  ...
+# Subtest: ciphertext tampering rejected
+ok 76 - ciphertext tampering rejected
+  ---
+  duration_ms: 249.070605
+  type: 'test'
+  ...
+# Subtest: malformed and oversize imports rejected
+ok 77 - malformed and oversize imports rejected
+  ---
+  duration_ms: 0.5659
+  type: 'test'
+  ...
+# Subtest: locked journal is encrypted and refuses edits, backup scrubs previous plaintext
+ok 78 - locked journal is encrypted and refuses edits, backup scrubs previous plaintext
+  ---
+  duration_ms: 411.632791
+  type: 'test'
+  ...
+# Subtest: locked journal schema rejects mixed plaintext and ciphertext and legacy vault
+ok 79 - locked journal schema rejects mixed plaintext and ciphertext and legacy vault
+  ---
+  duration_ms: 122.996988
+  type: 'test'
+  ...
+# Subtest: failed backup write cannot overwrite active state
+ok 80 - failed backup write cannot overwrite active state
+  ---
+  duration_ms: 0.339043
+  type: 'test'
+  ...
+1..80
+# tests 80
+# suites 0
+# pass 80
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1435.781098

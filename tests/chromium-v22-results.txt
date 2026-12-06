@@ -1,0 +1,86 @@
+=== preview ===
+PASS 1 — accueil mobile et cinq zones
+PASS 2 — QCM complet
+PASS 3 — isolation en mémoire
+PASS 4 — saisie espagnole
+PASS 5 — dialogue guidé
+PASS 6 — renommage échappé
+PASS 7 — aucune erreur JavaScript ni requête réseau (voix non sollicitée)
+=== v03-preview ===
+PASS 1 — placement complet, sans XP
+PASS 2 — deux difficultés distinctes
+PASS 3 — mémory, erreur puis toutes les paires
+PASS 4 — reconstruction et retrait de mots
+PASS 5 — six fiches de grammaire
+PASS 6 — confirmation des deux profils
+PASS 7 — avatar indépendant
+PASS 8 — aucun débordement, erreur JS ni requête réseau
+=== v04-preview ===
+PASS 1 — 30 dialogues à embranchements + 3 classiques
+PASS 2 — les 30 parcours complets, pas de progression prématurée
+PASS 3 — erreur, deux indices, délai court
+PASS 4 — consentement et alternative écrite
+PASS 5 — API simulée locale, arrêt au changement de profil
+PASS 6 — écoute, vitesses simulées, indices
+PASS 7 — huit exercices de grammaire interactifs
+PASS 8 — rappel échu, intervalle augmenté, pas de XP
+PASS 9 — aucun débordement, erreur JS ni requête réseau
+=== v05-preview ===
+PASS 1 — catalogue, compteurs, 100 mots par lieu
+PASS 2 — maison et personnages SVG, 8 interactions, verrouillage
+PASS 3 — huit interactions complètes, erreurs sans pénalité, mission réussie
+PASS 4 — répétition sans double récompense
+PASS 5 — quatre décorations répercutées visuellement
+PASS 6 — isolation des maisons, exercices et retours de profil
+PASS 7 — croissance du personnage au seuil de 350 mots
+PASS 8 — 320/390/740 px, zéro erreur JavaScript, zéro requête réseau
+=== v06-preview ===
+PASS 1 — catalogue et compteur 500
+PASS 2 — 30 nouveaux parcours de dialogue
+PASS 3 — consentement local exact et rendu SVG
+PASS 4 — refus sans changement
+PASS 5 — rôles de niveaux différents, rappel et double validation sans doublon
+PASS 6 — deux jeux, quatre rôles, erreurs sans pénalité
+PASS 7 — huit missions, aucun XP ni pénalité
+PASS 8 — mobile, zéro erreur JS et zéro requête réseau
+=== v07-preview ===
+PASS 1 — catalogue 600
+PASS 2 — 30 branches de conversation
+PASS 3 — 10 branches histoires et erreurs
+PASS 4 — 12 activités de compréhension et grammaire
+PASS 5 — immersion et traduction à la demande
+PASS 6 — journal séparé, échappement et suppression
+PASS 7 — mobile, validation, zéro erreur JS et zéro requête
+=== v08-preview ===
+PASS 1 — 700 entrées, compteur et lieu
+PASS 2 — 30 branches de dialogues réelles dans le DOM
+PASS 3 — commandes de sauvegarde et aide installation
+PASS 4 — deux révisions ordonnées, copie précédente
+PASS 5 — conflit de révision refusé
+PASS 6 — restauration explicite
+PASS 7 — événement inter-onglet simulé
+PASS 8 — journal verrouillé et autre profil indépendant
+PASS 9 — mobile, zéro erreur JS et zéro requête
+=== game-v20-preview ===
+WebGL indisponible Error: Contexte non disponible
+3D indisponible : utilise les boutons des objets. []
+WebGL available: False
+PASS locked salon (WebGL availability reported separately)
+WebGL indisponible Error: Contexte non disponible
+WebGL indisponible Error: Contexte non disponible
+WebGL indisponible Error: Contexte non disponible
+WebGL indisponible Error: Contexte non disponible
+PASS six skills, salon, profile isolation
+=== game-v21-preview ===
+PASS parent dialogue and contextual lesson
+PASS quest feedback, lock and preserved canvas
+PASS mobile 320px and no JS error
+PASS contextual door only opens after mastery
+=== game-v211-preview ===
+PASS story progression from bed to window to door via parents
+PASS narrative finale and unlocked salon
+PASS independent story progress and no JS error
+=== game-v22-preview ===
+PASS actual touch event -> mesh selection -> Spanish object sheet (GL double)
+PASS direct touch -> exercise -> saved skill, no gate bypass (GL double)
+PASS independent profile and no JS error (GL double)

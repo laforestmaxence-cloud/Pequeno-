@@ -1,0 +1,9 @@
+WebGL indisponible Error: Contexte non disponible
+3D indisponible : utilise les boutons des objets. []
+WebGL available: False
+PASS locked salon (WebGL availability reported separately)
+WebGL indisponible Error: Contexte non disponible
+WebGL indisponible Error: Contexte non disponible
+WebGL indisponible Error: Contexte non disponible
+WebGL indisponible Error: Contexte non disponible
+PASS six skills, salon, profile isolation

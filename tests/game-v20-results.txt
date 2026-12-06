@@ -1,0 +1,21 @@
+Error
+3D indisponible : utilise les boutons des objets. []
+WebGL available: False
+PASS locked salon (WebGL availability reported separately)
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+Error
+PASS six skills, salon, profile isolation

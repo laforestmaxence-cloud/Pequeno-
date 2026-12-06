@@ -1,0 +1,9 @@
+PASS 1 — 700 entrées, compteur et lieu
+PASS 2 — 30 branches de dialogues réelles dans le DOM
+PASS 3 — commandes de sauvegarde et aide installation
+PASS 4 — deux révisions ordonnées, copie précédente
+PASS 5 — conflit de révision refusé
+PASS 6 — restauration explicite
+PASS 7 — événement inter-onglet simulé
+PASS 8 — journal verrouillé et autre profil indépendant
+PASS 9 — mobile, zéro erreur JS et zéro requête

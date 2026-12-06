@@ -1,0 +1,3 @@
+PASS change camera height (GL double)
+PASS two-finger pan changes view without selecting an object (synthetic touch pointers, GL double)
+PASS object card leaves focused canvas unobscured (GL double)

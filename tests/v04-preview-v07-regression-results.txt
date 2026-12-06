@@ -1,0 +1,9 @@
+PASS 1 — 30 dialogues à embranchements + 3 classiques
+PASS 2 — les 30 parcours complets, pas de progression prématurée
+PASS 3 — erreur, deux indices, délai court
+PASS 4 — consentement et alternative écrite
+PASS 5 — API simulée locale, arrêt au changement de profil
+PASS 6 — écoute, vitesses simulées, indices
+PASS 7 — huit exercices de grammaire interactifs
+PASS 8 — rappel échu, intervalle augmenté, pas de XP
+PASS 9 — aucun débordement, erreur JS ni requête réseau

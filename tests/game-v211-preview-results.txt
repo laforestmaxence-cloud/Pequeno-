@@ -1,0 +1,3 @@
+PASS story progression from bed to window to door via parents
+PASS narrative finale and unlocked salon
+PASS independent story progress and no JS error

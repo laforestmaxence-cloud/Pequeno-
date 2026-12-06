@@ -1,0 +1,7 @@
+PASS accueil 2D et navigation mobile
+PASS découverte progressive et verrouillage
+PASS maîtrise et progression
+PASS deux profils indépendants en mémoire
+PASS chambre 2D tactile
+PASS dialogue bébé avec maman
+PASS Juntos et interface export/import historiques

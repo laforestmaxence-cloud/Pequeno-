@@ -1,0 +1,51 @@
+# Pequeño — programme directeur d'apprentissage et Juntos
+
+## Règles non négociables
+Priorité aux interactions longues et utiles, à la méthode de rappel espacé, au vocabulaire fréquent et à une progression réellement mesurée. Inspiration Globish adaptée à l'espagnol (pas une certification CECRL ni une reproduction de programme commercial). Espagnol d'usage en Espagne, variantes régionales identifiées. Deux profils locaux indépendants, pas d'achat, pas de Qwen, pas de modification Today/RaveMap. Aucun nouveau score individuel dans les dialogues communs sans décision explicite. CI et preuve avant publication, rollback, SHA attendu. Lots cohérents et substantiels ; pas de compteur gonflé avec des conjugaisons, des synonymes ou des traductions dupliquées.
+
+## Objectifs à terme — non réalisés
+| Jalon | Mots prioritaires (lemmes uniques vérifiés) | Leçons cumulées (objectif) | Compétences visées |
+|---|---:|---:|---|
+| 1 — survie | 500 | 30 | Saluer, demander, nombres, lieux, besoins |
+| 2 — quotidien | 1500 | 70 | Famille, repas, achats, trajets, hébergement, santé simple |
+| 3 — autonomie | 3000 | 130 | Raconter, expliquer, démarches, travail, opinions |
+| 4 — approfondissement | 5000+ | 200+ | Nuances, argumentation, écoute variée, expressions familières |
+
+Mesurer séparément lemmes, expressions, formes conjuguées, situations, leçons terminées et conversations. Les 480 expressions du parcours principal actuel et les 700 entrées historiques ne doivent pas être additionnées sans déduplication et analyse lexicale. Chaque leçon nouvelle vise 20 à 30 expressions utiles, phrases naturelles, production orale/écrite, compréhension, grammaire et révisions. Aucun niveau garanti par un nombre de mots. Planifier 200 leçons réparties en 10 blocs de 20 : bases, famille et maison, temps et déplacements, commerces, voyages/camping-car, santé et démarches, travail, relations et émotions, récit et opinions, approfondissement. Les 16 leçons actuelles restent stables. Avant d'étendre le déblocage, inventorier les identifiants historiques et tester les migrations.
+
+## Juntos — priorité immédiate
+Dialogues sur un appareil partagé : tours alternés, un joueur lit la question, l'autre répond, puis échange. 15 à 30 tours par scénario, 4 à 6 choix, plusieurs réponses acceptées si appropriées, erreurs explicatives et nouvelle tentative sans pénaliser les acquis. À terme : embranchements répétés avec conséquences, distracteurs plausibles, faux amis, niveau et aide adaptés à chaque profil, récapitulatif et reprise facultative. Plus de 100 scénarios progressivement, pas de génération artificielle répétitive. Premiers sujets : café, camping, restaurant, marché, pharmacie (langue uniquement), transport, loisirs, logement, administration. Favoriser les scénarios réels et simulés sans obligation d'achat.
+
+## Étapes vérifiables
+- V3.5.3 candidat : deux scénarios de 18 tours, choix initial à deux branches, relance spécifique au tour 2, puis parcours guidé convergent ; quatre réponses par tour, cinq au premier dont deux acceptées. 36 tours nominaux, 38 questions distinctes (avec deux relances alternatives), 4 parcours possibles. 9 réponses par personne. Aide textuelle facultative, voix système, récapitulatif par joueur, inversion de l'ordre. Session volontairement volatile, aucun XP, score permanent ni nouvelle sauvegarde. Certains distracteurs sont volontairement simples ; pas de validation exhaustive de la langue ni de dialogues libres.
+- Lot suivant : embranchements aux différents moments, contextes explicites, faux amis réellement crédibles, adaptation par joueur, plus de scénarios de 20 à 30 tours ; tests d'arbre et de cohérence des choix.
+- En parallèle : inventaire dédupliqué du vocabulaire et plan des leçons ; premiers lots de nouvelles leçons complètes, progression préservée et tests de migration.
+- Costa Clara : bulles, contraste, indicateur du joueur, progression et correction animée, mouvement réduit. Continuer les personnages et scènes originales sans dépenses. Test iPhone réel requis.
+
+## Validation
+Contrôles Node de toutes les routes, rejet des actions périmées, unicité des options, alternance, réinitialisation, aucune modification des profils ; Chromium intégré mobile, clavier et navigation ; révision linguistique humaine et tests Safari physiques distincts. Aucune dépense.
+
+## Inventaire de référence V3.5.3
+Calcul réel via le connecteur GitHub sur les sept catalogues historiques et v30.js : 700 entrées historiques distinctes, 480 expressions principales distinctes, 41 entrées communes, union de 1 139 entrées espagnoles normalisées. 659 candidats à une forme d'un seul mot après retrait d'un article initial. NFC, minuscules, espaces et ponctuation périphérique normalisés ; accents conservés. Une forme fléchie n'est pas nécessairement un lemme. Les dialogues, cartes de conjugaison et dictionnaire ne sont pas ajoutés à ce total. Aucun décompte de lemmes validés n'est annoncé. Script reproductible `node tools/lexical-inventory.cjs` ; test synthétique local réussi. Vérification du script sur le dépôt complet dans la prochaine CI. Prochain travail : classement grammatical, rapprochement singulier/pluriel, formes conjuguées, priorité fréquentielle vérifiée et couverture par leçon.
+
+- V3.5.4 candidat : restaurant, troisième scénario de 18 tours avec contexte et deux décisions indépendantes. Les objectifs de 200 leçons et 5 000 lemmes restent des cibles ; aucun nouveau total lexical annoncé. Prochaine priorité : adaptation de la difficulté par joueur et premier lot de nouvelles leçons suivant l'inventaire lexical.
+
+## Priorité V4.0 — simplicité avant multiplication des menus
+Parcours unique, quatre onglets, ateliers secondaires, coach 2D et test de positionnement individuel. Le test permet de franchir les leçons faciles sans les présenter comme maîtrisées ; chaque leçon reste rejouable. Poursuivre ensuite des lots substantiels de nouvelles leçons, d'associations/conjugaisons au sein des leçons et de conversations Juntos. Maintenir les objectifs de 200 leçons et 5000 lemmes utiles, non encore atteints.
+
+- V4.1 candidat : 18 leçons principales et 540 expressions, ajout de 60 expressions pratiques et de 2 leçons complètes. Association et conjugaison proposées dans le même parcours, quatrième dialogue de 20 tours avec 3 décisions. Objectifs 200 leçons / 5 000 lemmes maintenus ; inventaire lexical recalculable, pas de nombre de lemmes affirmé.
+
+V4.2 candidat : 20 leçons, 600 expressions principales. Objectif 200 leçons et 5000 lemmes inchangé.
+
+V4.2 publiée après CI complète : 20 leçons, 600 expressions. Priorité suivante : dialogues longs, nouveaux portraits et enrichissement lexical.
+
+V4.3 candidat : 24 leçons, 720 expressions principales, sans revendication de lemmes. Objectifs à long terme inchangés.
+
+
+## V4.3 — conversations et avatars (candidat)
+- Deux scénarios Juntos, marché et musée, 20 tours chacun, 4 choix ordinaires et 5 aux décisions, 2 bifurcations indépendantes par scénario modifiant réellement la relance. Total : 6 scénarios, 114 tours nominaux, 8 nouvelles routes et 16 combinaisons route/joueur. Prix, horaires et musée fictifs. Aucun XP individuel ni stockage nouveau.
+- Avatars SVG 2D : attente, réussite, nouvel essai ; réactions visibles sur le joueur actif et le coach, animation légère désactivée avec mouvement réduit. Quatre onglets et 24 leçons/720 expressions conservés. Le stockage des profils n'est pas modifié.
+- 17 tests Node locaux réussis sur le contrat de transitions reconstruit et les expressions ; trois maquettes Chromium (320×568, 390×844, 844×390) réussies. Tests Node ajoutés au moteur réel et parcours Chromium intégrés aux régressions existantes. Correction du compteur de l'historique du train : 20 tours, pas 24 leçons. Empreintes locales Git : juntos43.js e97e4164321bc95d5a0ac51957a7598101245c60, avatar43.js ad4d320467294cef50ed9bf95ec952f4089077dd, avatar.css 3ca53bfa4a0949db50ebd6738177d10c63fe843c. CI complète et contrôle physique iPhone 11 restent distincts. Aucune publication publique avant validation.
+- Suite : inventaire lexical lemmatisé et vérifié, paliers 500/1500/3000/5000 lemmes réellement distincts ; 200+ leçons, 100 dialogues, alternance traduction/écoute/écrit/association/conjugaison/reconstruction, éviter répétition inverse immédiate. Pas de 3D, dépenses, Qwen, Codex ou Today/RaveMap.
+
+- CI 47678681312 : 202 tests Node réussis sur 203 ; échec du compteur de ressources hors ligne (34 au lieu de 31). Correction du test pour exiger 34 ressources distinctes, lecture hors ligne des 3 nouveaux fichiers et refus de chacun si MIME invalide ; 9 tests locaux SW réussis, empreintes identiques aux blobs. Nouvelle CI intégrale obligatoire.

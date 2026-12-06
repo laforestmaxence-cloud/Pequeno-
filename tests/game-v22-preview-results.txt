@@ -1,0 +1,3 @@
+PASS actual touch event -> mesh selection -> Spanish object sheet (GL double)
+PASS direct touch -> exercise -> saved skill, no gate bypass (GL double)
+PASS independent profile and no JS error (GL double)
