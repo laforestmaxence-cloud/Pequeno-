@@ -21,7 +21,7 @@ jobs:
           apt-get update -qq
           apt-get install -y --no-install-recommends chromium python3 python3-venv fonts-liberation
           python3 -m venv /tmp/pequeno-venv
-          /tmp/pequeno-venv/bin/pip install --disable-pip-version-check playwright==1.51.1
+          /tmp/pequeno-venv/bin/pip install --disable-pip-version-check playwright==1.65.3
           mkdir -p /mnt/data
       - name: Chromium touch and historical regression
         run: |
