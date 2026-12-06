@@ -2,13 +2,13 @@ from playwright.sync_api import sync_playwright,expect
 from build_preview import build
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
- for width,height,target in [(320,568,2),(390,844,20),(844,390,4)]:
+ for width,height,target in [(320,568,2),(390,844,24),(844,390,4)]:
   page=b.new_page(viewport={'width':width,'height':height},has_touch=True,is_mobile=True,device_scale_factor=1,reduced_motion='reduce')
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(build(False))
   assert page.locator('.p30nav button').count()==4
   assert page.locator('.p30nav button').evaluate_all('xs=>xs.map(e=>e.dataset.page)')==['home30','review30','couple','profiles']
   assert page.locator('.v40tools').evaluate('e=>!e.open')
-  assert page.locator('.p30step[data-p30^="lesson:"]').count()==20
+  assert page.locator('.p30step[data-p30^="lesson:"]').count()==24
   assert page.locator('.p30step[data-p30="lesson:1"]').is_disabled()
   before=page.evaluate('JSON.stringify(state.profiles)')
   if width==390:page.screenshot(path='/mnt/data/Pequeno-V40-parcours.png')
@@ -26,7 +26,7 @@ with sync_playwright() as p:
   assert page.evaluate('n=>P30.next(profile())===n&&profile().v30===undefined&&Engine.validate(state)',target)
   assert page.locator('.v40skipped').count()==target
   assert not page.locator('.p30step[data-p30="lesson:0"]').is_disabled()
-  if target<20:assert not page.locator(f'.p30step[data-p30="lesson:{target}"]').is_disabled()
+  if target<24:assert not page.locator(f'.p30step[data-p30="lesson:{target}"]').is_disabled()
   page.locator('[data-action=switch]').tap()
   assert page.evaluate('P30.next(profile())===0&&profile().v40===undefined')
   page.locator('[data-v40=menu]').tap();page.locator('[data-v40="start:1"]').tap()

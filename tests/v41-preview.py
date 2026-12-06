@@ -6,7 +6,7 @@ with sync_playwright() as p:
   page=b.new_page(viewport={'width':width,'height':height},has_touch=True,is_mobile=True,device_scale_factor=1,reduced_motion='reduce')
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(build(False))
   assert page.locator('.p30nav button').count()==4
-  assert page.locator('.p30step[data-p30^="lesson:"]').count()==20
+  assert page.locator('.p30step[data-p30^="lesson:"]').count()==24
   page.evaluate('profile().v40=16;render()')
   assert page.locator('.p30step[data-p30="lesson:17"]').is_disabled()
   page.locator('.p30step[data-p30="lesson:16"]').tap();page.locator('[data-p30=begin]').tap()
@@ -51,7 +51,7 @@ with sync_playwright() as p:
    route={0:mask&1,4:(mask>>1)&1,9:(mask>>2)&1}.get(i,0)
    right=next(k for k,o in enumerate(model['options']) if o['ok'] and o['branch']==route)
    page.locator(f'[data-j353="answer:{i}:{right}"]').tap();page.locator(f'[data-j353="next:{i}"]').tap()
-  expect(page.get_by_role('heading',name='¡Enhorabuena!')).to_be_visible();assert page.locator('.j353history p').count()==20;assert page.evaluate('JSON.stringify(state)')==before
+  expect(page.get_by_role('heading',name='¡Enhorabuena!')).to_be_visible();assert page.locator('.j353history p').count()==24;assert page.evaluate('JSON.stringify(state)')==before
   assert not errors,errors;print('PASS new lesson 30 expressions, in-lesson association and cloze, four tabs, 20 alternating train turns, profiles',width,height)
   page.close()
  b.close()

@@ -12,7 +12,7 @@ with sync_playwright() as p:
   expect(page.locator('.costa-stop')).to_have_count(8)
   expect(page.locator('.costa-land')).to_have_count(8)
   expect(page.locator('.costa-stop[data-costa-state=locked]')).to_have_count(7)
-  assert page.locator('.costa-route-progress').evaluate('e=>e.value===0&&e.max===20')
+  assert page.locator('.costa-route-progress').evaluate('e=>e.value===0&&e.max===24')
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(width,height)
   assert page.locator('.costa-person').evaluate('el=>getComputedStyle(el).animationName')=='none'
   assert page.evaluate('new Set(Array.from({length:8},(_,i)=>Costa351.portrait(i))).size===8')
