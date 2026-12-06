@@ -49,7 +49,7 @@ El terreno está resbaladizo después de la lluvia|Le terrain est glissant aprè
 No nos acerquemos al borde del barranco|Ne nous approchons pas du bord du ravin
 ¿Hay un itinerario alternativo más corto?|Y a-t-il un itinéraire alternatif plus court ?
 Estamos cerca de la cumbre de la colina|Nous sommes près du sommet de la colline
-Desde aquí se ve todo el valle|D’ici, on voit toute la vallée
+Desde el mirador se distinguen los tejados del pueblo|Depuis le belvédère, on distingue les toits du village
 Voy a sacar una foto del paisaje|Je vais prendre une photo du paysage
 No dejemos ningún residuo en el camino|Ne laissons aucun déchet sur le chemin
 Las nubes empiezan a cubrir el cielo|Les nuages commencent à couvrir le ciel
