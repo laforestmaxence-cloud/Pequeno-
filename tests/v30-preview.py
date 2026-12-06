@@ -15,7 +15,7 @@ with sync_playwright() as p:
    page.locator('#p30written').fill(w);page.locator('[data-p30=writecheck]').tap()
   elif kind=='order':
    if id>=320:expect(page.get_by_text('Situation ·',exact=False)).to_be_visible()
-  expect(page.locator('[data-p30=ordercheck]')).to_be_disabled();page.locator('[data-p30="tile:0"]').tap();expect(page.locator('[data-p30="tile:0"]')).to_be_disabled();page.locator('[data-p30=undo]').tap()
+   expect(page.locator('[data-p30=ordercheck]')).to_be_disabled();page.locator('[data-p30="tile:0"]').tap();expect(page.locator('[data-p30="tile:0"]')).to_be_disabled();page.locator('[data-p30=undo]').tap()
    for tile in range(page.evaluate(f'P30.orderTokens(P30.items[{id}]).length')):page.locator(f'[data-p30="tile:{tile}"]').tap()
    page.locator('[data-p30=ordercheck]').tap()
   else:
