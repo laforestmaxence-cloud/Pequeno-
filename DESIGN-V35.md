@@ -16,3 +16,6 @@ Thème CSS isolé par classe racine `pequeno35`, activée uniquement dans render
 
 ## Conditions
 V3.4.7 : CI verte, 167 tests Node et suites Chromium historiques réussis ; 23 tests pédagogiques locaux réexécutés. La validation linguistique native et les essais physiques ne sont pas déclarés terminés. V3.5 reste sur dev/v32 jusqu'à CI intégrée et accord sur l'apparence. Aucun coût, Qwen ou Today/RaveMap. Aucun nouveau contenu, moteur, modèle de progression ou champ de sauvegarde.
+
+## Lot V3.5.1 — parcours illustré
+Huit portraits vectoriels originaux du bébé au senior, avec proportions, vêtements, couleurs et accessoires adaptés aux étapes. Huit variations d'un décor de village méditerranéen (ballon, cerf-volant, vélo, maison, sac, marché, olivier, banc). Aucun média externe. La ligne de parcours et le compteur utilisent P30.next et les boutons historiques ; les étapes verrouillées restent verrouillées, pas de nouveau déblocage, aucune donnée sauvegardée. Animation d'arrivée de 420 ms désactivée lorsque la réduction de mouvement est demandée. Portraits et décors vectoriels stylisés, non 3D. Ne pas confondre le test de composants avec un essai Safari ou sur téléphone physique.

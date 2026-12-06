@@ -66,3 +66,20 @@ button,input,select,textarea{min-height:44px}button:focus-visible,input:focus-vi
 @media(max-width:360px){.pequeno35 #app{padding-left:12px;padding-right:12px;--nav-space:98px}.pequeno35 .p30hero{padding:20px 14px}.pequeno35 .p30hero svg{width:70px}.pequeno35 .card{padding:14px}.pequeno35 .brand{font-size:1.35rem}.pequeno35 .p30nav button{font-size:9px;min-height:58px}.pequeno35 .p30phrase{gap:5px 6px}}
 @media(prefers-reduced-motion:no-preference){.pequeno35 button{transition:background .15s,transform .15s,box-shadow .15s}}
 @media(prefers-reduced-motion:reduce){.pequeno35 button{transition:none!important;animation:none!important}}
+
+/* V3.5.1 — illustrated route. Only active 2D screens. */
+.pequeno35 .p30hero .costa-person{width:clamp(100px,32vw,150px);height:auto;transform-origin:50% 90%}
+.pequeno35 .costa-progress{margin:18px 0 4px;color:#173a51;font-size:.85rem;font-weight:750;font-variant-numeric:tabular-nums}
+.pequeno35 .costa-route-progress{display:block;width:100%;height:12px;margin:0 0 15px;accent-color:#146d66}
+.pequeno35 .costa-route-progress{appearance:none;-webkit-appearance:none;border:0;border-radius:20px;overflow:hidden;background:#dbe8e9}
+.pequeno35 .costa-route-progress::-webkit-progress-bar{background:#dbe8e9;border-radius:20px}
+.pequeno35 .costa-route-progress::-webkit-progress-value{background:#146d66;border-radius:20px}
+.pequeno35 .costa-route-progress::-moz-progress-bar{background:#146d66;border-radius:20px}
+.pequeno35 .costa-stop{margin-left:17px;border-left:3px solid #9ac6c2;position:relative}
+.pequeno35 .costa-stop::before{content:'';position:absolute;left:-13px;top:24px;width:19px;height:19px;background:#146d66;border:4px solid #f2f6f7;border-radius:50%;box-sizing:border-box}
+.pequeno35 .costa-stop[data-costa-state=locked]::before{background:#9eafb8}
+.pequeno35 .costa-stop[data-costa-state=locked]{border-left-color:#dbe5e8}
+.pequeno35 .costa-land{display:block;width:100%;height:auto;margin:0 0 12px;border-radius:12px;max-height:100px}
+.pequeno35 .costa-stop[data-costa-state=locked] .costa-land{filter:saturate(.6)}
+@media(prefers-reduced-motion:no-preference){.pequeno35 .costa-person{animation:costa-arrive .42s ease-out both}@keyframes costa-arrive{from{transform:translateY(7px);opacity:.7}to{transform:translateY(0);opacity:1}}}
+@media(prefers-reduced-motion:reduce){.pequeno35 .costa-person{animation:none!important}}
