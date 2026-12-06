@@ -312,3 +312,5 @@ Voir PLAN-DIRECTEUR.md : jalons de 500/1500/3000/5000+ lemmes utiles, 200+ leço
 
 ## V4.2 candidat
 Intégration des 60 expressions poste/bibliothèque, 20 leçons et 600 expressions, IDs 540–599, deux conjugaisons supplémentaires, plafond de positionnement 20, ancien accès inchangé. Ajustements CSS des portraits existants, pas de nouveau dialogue dans ce lot. Deux tests locaux de contenu réussis ; CI intégrale requise avant publication. Export avant rollback.
+
+- V4.2 validée : CI 47675691145 job 146164835860, Node et Chromium réussis. Publication gh-pages af00de39c8421e9986cd30ace485b7afd682f366 avec SHA attendu, rollback/v420. Vérification physique iPhone non réalisée.

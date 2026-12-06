@@ -36,3 +36,5 @@ Parcours unique, quatre onglets, ateliers secondaires, coach 2D et test de posit
 - V4.1 candidat : 18 leçons principales et 540 expressions, ajout de 60 expressions pratiques et de 2 leçons complètes. Association et conjugaison proposées dans le même parcours, quatrième dialogue de 20 tours avec 3 décisions. Objectifs 200 leçons / 5 000 lemmes maintenus ; inventaire lexical recalculable, pas de nombre de lemmes affirmé.
 
 V4.2 candidat : 20 leçons, 600 expressions principales. Objectif 200 leçons et 5000 lemmes inchangé.
+
+V4.2 publiée après CI complète : 20 leçons, 600 expressions. Priorité suivante : dialogues longs, nouveaux portraits et enrichissement lexical.
