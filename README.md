@@ -68,3 +68,7 @@ Glisser pour orienter la caméra horizontalement et verticalement ; pincer pour 
 Premiers modèles importés Kenney CC0 (commode, lampe, livres, plante), intégrés à la scène avec picking direct et palette adaptée. Voir `ASSETS-V222.md`. 101 tests Node + 72 scénarios Chromium = 173 contrôles. Le rendu natif indépendant ne remplace pas un test WebGL Safari. Aucune nouvelle pièce, aucune modification du format de sauvegarde.
 
 V2.2.3 : tête de Mamá adaptée du pack Kenney Mini Characters (CC0), animation procédurale et textures procédurales ajustées. Voir `ASSETS-V223.md`. Les 176 contrôles ciblés comprennent 103 Node et 73 Chromium. Safari réel reste à vérifier.
+
+
+## V3.0 — Mi vida en España
+La version active abandonne la 3D au profit d'un parcours 2D d'espagnol pratique : 16 leçons, 80 expressions essentielles, 8 étapes de vie, maison et village à repères tactiles, conversations guidées et Juntos. Profils et données historiques conservés au schéma 7. Le nouveau parcours commence au stade bébé ; les anciennes compétences ne débloquent pas automatiquement les étapes. Tester sur https://laforestmaxence-cloud.github.io/Pequeno-/ ; fermer les onglets précédents pour permettre l'activation du nouveau cache. La voix dépend du navigateur ; éventuel service distant uniquement après accord. Site public, données locales non synchronisées. Certaines pièces partagent un décor générique ; le catalogue complet de commerces, les voyages et le reclassement du corpus restent à poursuivre.

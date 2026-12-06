@@ -1,8 +1,8 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 base=Path(__file__).resolve().parents[1]
-html=(base/'index.html').read_text().replace('<link rel="manifest" href="manifest.webmanifest">','').replace('<link rel="apple-touch-icon" href="icons/icon-192.png">','').replace('<link rel="stylesheet" href="style.css">','<style>'+(base/'style.css').read_text()+'</style>')
-for f in ['game-v20.js','scene-math-v21.js','scene-v20.js','immersive-v20.js','words.js','extra-words.js','words-v04.js','conversations-v04.js','words-v05.js','words-v06.js','conversations-v06.js','words-v07.js','conversations-v07.js','words-v08.js','conversations-v08.js','engine.js','v03.js','v04.js','life-v05.js','juntos-v06.js','adventure-v07.js','storage-v08.js','app.js']: html=html.replace(f'<script src="{f}"></script>', '<script>'+ (base/f).read_text()+'</script>')
+from build_preview import build
+html=build()
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':390,'height':844});errors=[];requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url));page.set_content(html.replace('<main id="app"></main>','<main id="app"></main><script>window.PEQUENO_PREVIEW=true;</script>'))
  page.locator('[data-extra=placement]').click()
