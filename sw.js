@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='pequeno-v343-1';
+const CACHE='pequeno-v344-1';
 const ASSETS=['./','./style.css','./words.js','./extra-words.js','./v03.js','./words-v04.js','./conversations-v04.js','./v04.js','./words-v05.js','./life-v05.js','./words-v06.js','./conversations-v06.js','./juntos-v06.js','./words-v07.js','./conversations-v07.js','./adventure-v07.js','./words-v08.js','./conversations-v08.js','./storage-v08.js','./game-v20.js','./engine.js','./v31.js','./v32.js','./v30.js','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 const absolute=a=>new URL(a,self.registration.scope).href;
 const MIME=a=>a==='./'?/text\/html/i:a.endsWith('.js')?/(javascript|ecmascript)/i:a.endsWith('.css')?/text\/css/i:a.endsWith('.png')?/image\/png/i:/(manifest\+json|application\/json)/i;
