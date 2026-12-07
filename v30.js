@@ -4,6 +4,7 @@ const P30=(()=>{
 const V41=typeof Peq41!=='undefined'?Peq41:require('./v41.js');
 const V48=typeof Peq48!=='undefined'?Peq48:require('./v48.js');
 const V49=typeof Peq49!=='undefined'?Peq49:require('./v49.js');
+const V50=typeof Peq50!=='undefined'?Peq50:require('./v50.js');
 const recentAttempts=new WeakMap();
 function rememberAttempt(p,id,mode){const recent=recentAttempts.get(p)||[];recentAttempts.set(p,[{id,mode},...recent.filter(r=>r.id!==id)].slice(0,5));}
 const ages=['Bebé','Pequeñín','Niño','Adolescente','Joven','Adulto','Maduro','Señor / Señora'];
@@ -126,7 +127,7 @@ const equivalentGroups=[['Hola','Buenos días','Buenas tardes'],['Sin embargo','
 Object.assign(acceptedVariants,{'Me visto':['Yo me visto'],'Me despierto temprano':['Yo me despierto temprano'],'Voy a desayunar':['Yo voy a desayunar'],'Quiero una manzana':['Yo quiero una manzana'],'No tengo sed':['Yo no tengo sed'],'Tengo mucha hambre':['Yo tengo mucha hambre'],'Me siento mejor':['Yo me siento mejor'],'Estoy tranquilo':['Yo estoy tranquilo'],'Quiero estar solo':['Yo quiero estar solo'],'Me encanta':['Me gusta muchísimo'],'He perdido el billete':['He perdido mi billete'],'¿Dónde puedo aparcar?':['¿Dónde puedo estacionar?','¿Dónde puedo aparcar el coche?'],'¿Tiene cambio?':['¿Tiene usted cambio?'],'Necesito descansar':['Yo necesito descansar'],'De repente':['De pronto'],'Además':['Asimismo','También']});
 function normalizedAnswers(w,mode){return new Set([w[mode===1?'fr':'es'],...(mode===2&&Object.hasOwn(acceptedVariants,w.es)?acceptedVariants[w.es]:[])].map(norm));}
 function potentiallyAmbiguous(w,x,mode){if(equivalentGroups.some(g=>g.includes(w.es)&&g.includes(x.es)))return true;const left=normalizedAnswers(w,mode),right=normalizedAnswers(x,mode);return [...left].some(a=>right.has(a));}
-function reviewActivity(q,entry,review){if(!review||!entry)return undefined;if(q.w.id>=1320)return V49.review(q,entry);if(q.w.id>=1080)return V48.review(q,entry);if(entry.streak===0)return 'choice';if(entry.mask===3&&entry.streak>=3&&q.w.id<192)return q.mode===1?'listen':'write';return undefined;}
+function reviewActivity(q,entry,review){if(!review||!entry)return undefined;if(q.w.id>=1440)return V50.review(q,entry);if(q.w.id>=1320)return V49.review(q,entry);if(q.w.id>=1080)return V48.review(q,entry);if(entry.streak===0)return 'choice';if(entry.mask===3&&entry.streak>=3&&q.w.id<192)return q.mode===1?'listen':'write';return undefined;}
 function branchRecap(b){if(b.stage!==2||![0,1].includes(b.choice))return [];const first=branchStep(b.lesson,0),second=branchStep(b.lesson,1,b.choice);if(!first||!second)return [];return [first,second].map((s,i)=>({prompt:s.prompt,fr:s.fr,answer:i===0?s.choices[b.choice]:s.choices.find(w=>w.id===s.answer)}));}
 function writingKey(value){return String(value).normalize('NFC').toLocaleLowerCase('es').replace(/^\s*[¿¡]+/,'').replace(/[?!.,;:]+\s*$/,'').replace(/^(no|sí)\s*,\s*/,'$1 , ').replace(/(?!^)\s*,\s*/g,' ').replace(/\s+/g,' ').trim();}
 // Preserve the distinction between an initial standalone no/sí and a negation.
@@ -165,7 +166,7 @@ function planQuestions(p,ids,review=false){
   const queue=selected.map(id=>({w:items[id],mask:p.v30?.[id]?.mask||0}));
   const qs=[];let want=1;
   while(queue.length){let i=queue.findIndex(q=>q.mask===0||q.mask===3||q.mask===(want===1?2:1));if(i<0)i=0;const {w,mask}=queue.splice(i,1)[0];const mode=mask===1?2:mask===2?1:want;const q={w,mode};const adaptive=reviewActivity(q,p.v30?.[w.id],review);if(adaptive)q.adaptive=adaptive;qs.push(q);want=mode===1?2:1;}
-  return V49.space(qs,recentAttempts.get(p)||[]);
+  return V50.space(qs,recentAttempts.get(p)||[]);
 }
 function start(ids,review=false){const qs=planQuestions(profile(),ids,review);if(!qs.length)return;if(!review&&typeof P40!=='undefined')qs.forEach((q,i)=>{const a=P40.mixedActivity(q,i);if(a)q.adaptive=a;});branch=null;round={owner:state.active,i:0,review,intro:!review,qs,answer:null,reveal:false,fallback:false,order:[],bonus:null,bonusSeen:[],bonusAuto:false};render();}
 function bonusKind(r){return !r.review&&r.answer&&r.qs.length>=15&&!r.bonusSeen.includes(r.i)&&r.qs.every(q=>lessonOf(q.w.id)===lessonOf(r.qs[0].w.id))?(r.i===4?'match':r.i===14?'verb':null):null;}
