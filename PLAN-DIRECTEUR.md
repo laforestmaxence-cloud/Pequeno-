@@ -163,3 +163,10 @@ V4.3 candidat : 24 leçons, 720 expressions principales, sans revendication de l
 - 2 conversations de 20 tours (achat de plantes et laverie), deux choix indépendants par scène et quatre conséquences différées ; total 22 conversations longues et 434 tours nominaux. Simulations linguistiques fictives, deux profils et quatre onglets conservés.
 - Archive V5.1 : 271 candidats sur 337, JSON/TSV concordants ; module lexicon51 identique aux données d'archive. Audit partiel local contre les archives, audit intégral V51_LEXICAL en CI avec conservation des 4194 anciennes entrées. Aucun décompte de lemmes certifiés, aucun XP artificiel.
 - 31 tests locaux Node réussis (13 données/exercices, 16 transitions du moteur historique, 2 archive) ; maquettes Chromium aux trois formats 320×568, 414×896, 896×414 réussies. SHA locaux/distants concordants : v51.js 83e0870e6ffc36cf0809f4dee16936908349a01b, juntos51.js 9c619466efbfe9f92aa620dfe8beeed8913e9d30, lexicon51.js fe6b8dda621faa635dd22bc2ca32c272156025d7. 58 ressources hors ligne. CI intégrale requise avant publication ; aucune dépense, Qwen, Codex, 3D ou Today/RaveMap.
+
+
+## V5.1 publiée — 7 décembre 2026
+- CI 47824248629, job 146646318764 : 410/410 tests Node, zéro échec, Chromium complet à 414×896 et 320×568. 56 leçons, 1680 expressions, 22 conversations longues et 434 tours nominaux ; deux profils préservés.
+- V51_LEXICAL : 262/271 candidats retenus, neuf exclusions (el armario, el dedal, la duna, la endibia, el gorrión, el membrillo, el plumero, el romero, el visillo), 19 formes présentes dans les phrases ; 4576 entrées et 2752 formes autonomes canoniques, pas de lemmes certifiés. 4194 entrées V5.0 conservées.
+- Code 8d2a3d57e9596110752249899ee342138f7132d4 ; arbre 389f9f0a1cc4e861b615abb62caecefbcb2bb3c9 ; publication gh-pages 6625c8503127471b2d950b3f1aeb94a2e5040461 avec SHA attendu a600b5fe21bbe3f8a3e0a866ce160c5c087eb2c4 sans force. Arbre public identique à la CI. Propagation HTTP et Safari physique non vérifiés.
+- V5.2 : archive de 279 verbes présélectionnés, prototype séquentiel du dictionnaire à vérifier sur catalogue réel avant adoption. Aucune dépense, Qwen, Codex, 3D ni Today/RaveMap.
