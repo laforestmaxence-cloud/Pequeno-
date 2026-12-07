@@ -135,3 +135,10 @@ V4.3 candidat : 24 leçons, 720 expressions principales, sans revendication de l
 - 2 conversations de 20 tours (retard ferroviaire et dîner entre amis), deux choix indépendants par scène et quatre conséquences différées ; total 18 scénarios longs et 354 tours nominaux. Simulations fictives. Deux profils et quatre onglets inchangés.
 - 255 propositions d'adjectifs/formes adjectivales, audit local partiel sur archives (253 retenues, dont une exclusion ajoutée comme contrôle). Audit complet V49_LEXICAL obligatoire en CI, 3431 anciennes entrées à conserver. Les formes canoniques ne sont pas un décompte de lemmes certifiés : participes adjectivaux et polysémie à examiner ; pas d'XP artificiel.
 - 29 tests Node locaux réussis (13 données/exercices, 16 transitions du moteur historique), maquettes Chromium des deux dialogues à 320×568, 414×896, 896×414 réussies. SHA locaux/distants concordants : v49.js 4cb03c72cbb830a4a1630de2cbce308e5344164c, juntos49.js 61fd63d82d749176d573c08d29cce388e208211a, lexicon49.js 06628af6174e43456a097c67fe06319816a8e969. 52 ressources hors ligne. CI intégrale requise avant publication ; aucune dépense, Qwen, Codex, 3D ou Today/RaveMap.
+
+
+## V4.9 publiée — 7 décembre 2026
+- CI 47776528790, job 146485012065 : 354/354 tests Node et Chromium complet (414×896, 320×568). 48 leçons, 1440 expressions, 18 conversations et 354 tours nominaux ; deux profils préservés.
+- V49_LEXICAL : 240/255 candidats acceptés, 15 exclus, 20 formes déjà présentes dans des phrases ; 3791 entrées, 2207 formes autonomes canoniques (2207 après alias), pas de lemmes certifiés. 3431 entrées V4.8 conservées.
+- Code a29ebc21d157ffd4c07407c07ee9d8855a764695 ; arbre 7b5a3e118684b80c9c9b7e571160f9399c5a1e36 ; publication gh-pages c415671d29ebf385363e00225383518794667f7f avec SHA attendu dbc62254e5b0f84bc4217b09557a77f13363751f, sans force. Arbre public identique à la CI. Propagation HTTP et Safari physique non vérifiés.
+- Préparation V5.0 : archive pequeno-v50-preparation-lexicale.zip, 283 noms présélectionnés sur 349 ; audit complet requis. Aucune dépense, Qwen, Codex, 3D ni Today/RaveMap.
